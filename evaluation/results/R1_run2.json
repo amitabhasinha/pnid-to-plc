@@ -1,0 +1,538 @@
+{
+ "equipment": [
+  {
+   "tag": "R2-1",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-2",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-3",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-4",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "INJECTION PUMP 2",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "R1-1",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-2",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-3",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-4",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "INJECTION PUMP 1",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "AG-1",
+   "kind": "mixer",
+   "label": "AGITATOR"
+  },
+  {
+   "tag": "EXPANSION TANK",
+   "kind": "tank",
+   "label": null
+  },
+  {
+   "tag": "PU-9",
+   "kind": "pump",
+   "label": "STORAGE TRANSFER PUMP"
+  },
+  {
+   "tag": "SLAKER TRANSFER PUMP",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "SCREW CONVEYOR",
+   "kind": "package",
+   "label": "untagged screw conveyor under silo"
+  },
+  {
+   "tag": "VIBRATORY BIN DISCHARGER",
+   "kind": "package",
+   "label": null
+  },
+  {
+   "tag": "ANNEX S.N.V.",
+   "kind": "package",
+   "label": null
+  },
+  {
+   "tag": "ANNEX PUMP",
+   "kind": "pump",
+   "label": "untagged pump downstream of annex tank (HS A5)"
+  },
+  {
+   "tag": "ANNEX TANK",
+   "kind": "tank",
+   "label": null
+  },
+  {
+   "tag": "AG-2",
+   "kind": "mixer",
+   "label": "AGITATOR"
+  },
+  {
+   "tag": "LIME TRUCK",
+   "kind": "package",
+   "label": null
+  },
+  {
+   "tag": "STORAGE 1",
+   "kind": "tank",
+   "label": "V=25,000 USGAL"
+  },
+  {
+   "tag": "SILO",
+   "kind": "tank",
+   "label": "LIME SILO"
+  },
+  {
+   "tag": "REACTOR 2",
+   "kind": "tank",
+   "label": "V=20,000 USGAL"
+  },
+  {
+   "tag": "PORTABLE SLAKER S-1",
+   "kind": "package",
+   "label": "V=23,200 USGAL"
+  },
+  {
+   "tag": "REACTOR 1",
+   "kind": "tank",
+   "label": "V=20,000 USGAL"
+  },
+  {
+   "tag": "STORAGE 2",
+   "kind": "tank",
+   "label": "V=25,000 USGAL"
+  }
+ ],
+ "instruments": [
+  {
+   "tag": "FE 2",
+   "letters": "FE",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "10\"-CTW-004",
+   "legible": true
+  },
+  {
+   "tag": "HS R11",
+   "letters": "HS",
+   "loop": "R11",
+   "lane": "field",
+   "attached_to": "R1-1",
+   "legible": true
+  },
+  {
+   "tag": "HS R12",
+   "letters": "HS",
+   "loop": "R12",
+   "lane": "field",
+   "attached_to": "R1-2",
+   "legible": true
+  },
+  {
+   "tag": "HS R13",
+   "letters": "HS",
+   "loop": "R13",
+   "lane": "field",
+   "attached_to": "R1-3",
+   "legible": true
+  },
+  {
+   "tag": "HS R14",
+   "letters": "HS",
+   "loop": "R14",
+   "lane": "field",
+   "attached_to": "R1-4",
+   "legible": true
+  },
+  {
+   "tag": "AE 22",
+   "letters": "AE",
+   "loop": "22",
+   "lane": "field",
+   "attached_to": "REACTOR 2",
+   "legible": true
+  },
+  {
+   "tag": "AE 12",
+   "letters": "AE",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "REACTOR 1",
+   "legible": true
+  },
+  {
+   "tag": "FIT 2",
+   "letters": "FIT",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "FE 2",
+   "legible": true
+  },
+  {
+   "tag": "FE 1",
+   "letters": "FE",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "14\"-CTW-003",
+   "legible": true
+  },
+  {
+   "tag": "FIT 1",
+   "letters": "FIT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "FE 1",
+   "legible": true
+  },
+  {
+   "tag": "HS R24",
+   "letters": "HS",
+   "loop": "R24",
+   "lane": "field",
+   "attached_to": "R2-4",
+   "legible": true
+  },
+  {
+   "tag": "HS R23",
+   "letters": "HS",
+   "loop": "R23",
+   "lane": "field",
+   "attached_to": "R2-3",
+   "legible": true
+  },
+  {
+   "tag": "HS R22",
+   "letters": "HS",
+   "loop": "R22",
+   "lane": "field",
+   "attached_to": "R2-2",
+   "legible": true
+  },
+  {
+   "tag": "HS R21",
+   "letters": "HS",
+   "loop": "R21",
+   "lane": "field",
+   "attached_to": "R2-1",
+   "legible": true
+  },
+  {
+   "tag": "HS S2",
+   "letters": "HS",
+   "loop": "S2",
+   "lane": "field",
+   "attached_to": "INJECTION PUMP 2",
+   "legible": true
+  },
+  {
+   "tag": "HS S1",
+   "letters": "HS",
+   "loop": "S1",
+   "lane": "field",
+   "attached_to": "INJECTION PUMP 1",
+   "legible": true
+  },
+  {
+   "tag": "HS A1",
+   "letters": "HS",
+   "loop": "A1",
+   "lane": "field",
+   "attached_to": "AG-1",
+   "legible": true
+  },
+  {
+   "tag": "LT 1",
+   "letters": "LT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "STORAGE 1",
+   "legible": true
+  },
+  {
+   "tag": "HS 9",
+   "letters": "HS",
+   "loop": "9",
+   "lane": "field",
+   "attached_to": "PU-9",
+   "legible": true
+  },
+  {
+   "tag": "HS S2",
+   "letters": "HS",
+   "loop": "S2",
+   "lane": "field",
+   "attached_to": "SLAKER TRANSFER PUMP",
+   "legible": true
+  },
+  {
+   "tag": "HS 5",
+   "letters": "HS",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PORTABLE SLAKER S-1",
+   "legible": true
+  },
+  {
+   "tag": "HS C1",
+   "letters": "HS",
+   "loop": "C1",
+   "lane": "field",
+   "attached_to": "SCREW CONVEYOR",
+   "legible": true
+  },
+  {
+   "tag": "HS V1",
+   "letters": "HS",
+   "loop": "V1",
+   "lane": "field",
+   "attached_to": "VIBRATORY BIN DISCHARGER",
+   "legible": true
+  },
+  {
+   "tag": "PI A2",
+   "letters": "PI",
+   "loop": "A2",
+   "lane": "field",
+   "attached_to": "ANNEX PUMP",
+   "legible": true
+  },
+  {
+   "tag": "PI A1",
+   "letters": "PI",
+   "loop": "A1",
+   "lane": "field",
+   "attached_to": "ANNEX PUMP",
+   "legible": true
+  },
+  {
+   "tag": "HS A5",
+   "letters": "HS",
+   "loop": "A5",
+   "lane": "field",
+   "attached_to": "ANNEX PUMP",
+   "legible": true
+  },
+  {
+   "tag": "LT 2",
+   "letters": "LT",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "STORAGE 2",
+   "legible": true
+  },
+  {
+   "tag": "HS A2",
+   "letters": "HS",
+   "loop": "A2",
+   "lane": "field",
+   "attached_to": "AG-2",
+   "legible": true
+  }
+ ],
+ "valves": [],
+ "offpage": [
+  {
+   "text": "TREATED WATER M702",
+   "direction": "out"
+  },
+  {
+   "text": "RAW WATER M702",
+   "direction": "in"
+  },
+  {
+   "text": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-003)",
+   "direction": "in"
+  },
+  {
+   "text": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-004)",
+   "direction": "in"
+  }
+ ],
+ "flow_edges": [
+  {
+   "from": "F17",
+   "to": "FE 1",
+   "direction": "known"
+  },
+  {
+   "from": "FE 1",
+   "to": "REACTOR 1",
+   "direction": "known"
+  },
+  {
+   "from": "F20",
+   "to": "FE 2",
+   "direction": "known"
+  },
+  {
+   "from": "FE 2",
+   "to": "REACTOR 2",
+   "direction": "known"
+  },
+  {
+   "from": "REACTOR 1",
+   "to": "F4",
+   "direction": "known"
+  },
+  {
+   "from": "REACTOR 2",
+   "to": "F2",
+   "direction": "known"
+  },
+  {
+   "from": "LIME TRUCK",
+   "to": "PORTABLE SLAKER S-1",
+   "direction": "known"
+  },
+  {
+   "from": "SILO",
+   "to": "VIBRATORY BIN DISCHARGER",
+   "direction": "known"
+  },
+  {
+   "from": "VIBRATORY BIN DISCHARGER",
+   "to": "SCREW CONVEYOR",
+   "direction": "known"
+  },
+  {
+   "from": "SCREW CONVEYOR",
+   "to": "PORTABLE SLAKER S-1",
+   "direction": "known"
+  },
+  {
+   "from": "F10",
+   "to": "SLAKER TRANSFER PUMP",
+   "direction": "unknown"
+  },
+  {
+   "from": "F10",
+   "to": "ANNEX TANK",
+   "direction": "known"
+  },
+  {
+   "from": "PORTABLE SLAKER S-1",
+   "to": "SLAKER TRANSFER PUMP",
+   "direction": "known"
+  },
+  {
+   "from": "SLAKER TRANSFER PUMP",
+   "to": "STORAGE 1",
+   "direction": "known"
+  },
+  {
+   "from": "SLAKER TRANSFER PUMP",
+   "to": "STORAGE 2",
+   "direction": "known"
+  },
+  {
+   "from": "STORAGE 1",
+   "to": "PU-9",
+   "direction": "known"
+  },
+  {
+   "from": "PU-9",
+   "to": "STORAGE 2",
+   "direction": "known"
+  },
+  {
+   "from": "STORAGE 1",
+   "to": "INJECTION PUMP 1",
+   "direction": "unknown"
+  },
+  {
+   "from": "STORAGE 2",
+   "to": "INJECTION PUMP 2",
+   "direction": "unknown"
+  },
+  {
+   "from": "INJECTION PUMP 1",
+   "to": "REACTOR 1",
+   "direction": "known"
+  },
+  {
+   "from": "INJECTION PUMP 2",
+   "to": "REACTOR 2",
+   "direction": "known"
+  },
+  {
+   "from": "STORAGE 1",
+   "to": "REACTOR 1",
+   "direction": "unknown"
+  },
+  {
+   "from": "STORAGE 1",
+   "to": "REACTOR 2",
+   "direction": "unknown"
+  },
+  {
+   "from": "ANNEX TANK",
+   "to": "ANNEX PUMP",
+   "direction": "known"
+  },
+  {
+   "from": "ANNEX PUMP",
+   "to": "ANNEX S.N.V.",
+   "direction": "known"
+  },
+  {
+   "from": "ANNEX PUMP",
+   "to": "EXPANSION TANK",
+   "direction": "unknown"
+  },
+  {
+   "from": "RAW WATER M702",
+   "to": "SLAKER TRANSFER PUMP",
+   "direction": "unknown"
+  },
+  {
+   "from": "SCREW CONVEYOR",
+   "to": "SILO",
+   "direction": "unknown"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "FE 2",
+   "to": "FIT 2"
+  },
+  {
+   "from": "FE 1",
+   "to": "FIT 1"
+  }
+ ],
+ "loops": [],
+ "io_points": []
+}

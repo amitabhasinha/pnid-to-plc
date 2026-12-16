@@ -1,0 +1,1472 @@
+{
+ "sheet_id": "R4",
+ "drawing": "10-1357-02 M773",
+ "keyed_by": "reader B agent (Claude), 2026-12-16",
+ "checked_by": null,
+ "equipment": [
+  {
+   "tag": "PU-3",
+   "kind": "pump",
+   "label": "PUMP 100 GPM 20 PSI",
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    514,
+    134,
+    543,
+    174
+   ],
+   "view": "2 PUMPING STATION 2"
+  },
+  {
+   "tag": "PU-4",
+   "kind": "pump",
+   "label": "PUMP 100 GPM 20 PSI",
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    555,
+    134,
+    584,
+    174
+   ],
+   "view": "2 PUMPING STATION 2"
+  },
+  {
+   "tag": "PU-1",
+   "kind": "pump",
+   "label": null,
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    408,
+    329,
+    421.5,
+    426
+   ],
+   "view": "1 PUMPING STATION 1"
+  },
+  {
+   "tag": "PU-2",
+   "kind": "pump",
+   "label": null,
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    451,
+    329,
+    464.5,
+    426
+   ],
+   "view": "1 PUMPING STATION 1"
+  },
+  {
+   "tag": "PU-14",
+   "kind": "pump",
+   "label": null,
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    499.5,
+    329,
+    513,
+    426
+   ],
+   "view": "1 PUMPING STATION 1"
+  },
+  {
+   "tag": "PU-15",
+   "kind": "pump",
+   "label": null,
+   "alt_tags": [],
+   "legible": true,
+   "bbox": [
+    538.5,
+    329,
+    552,
+    426
+   ],
+   "view": "1 PUMPING STATION 1"
+  }
+ ],
+ "instruments": [
+  {
+   "tag": "YI 3",
+   "letters": "YI",
+   "loop": "3",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    427.7,
+    110.6,
+    438.6,
+    121.6
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "HS 3C",
+   "letters": "HS",
+   "loop": "3C",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    438.7,
+    110.6,
+    449.6,
+    121.6
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "XC 3B",
+   "letters": "XC",
+   "loop": "3B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    462.1,
+    110.6,
+    473.2,
+    121.7
+   ]
+  },
+  {
+   "tag": "XC 3A",
+   "letters": "XC",
+   "loop": "3A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    485.4,
+    133.9,
+    496.4,
+    145.0
+   ]
+  },
+  {
+   "tag": "HS 3B",
+   "letters": "HS",
+   "loop": "3B",
+   "lane": "field",
+   "attached_to": "PU-3",
+   "legible": true,
+   "bbox": [
+    451.0,
+    156.1,
+    462.0,
+    167.0
+   ],
+   "annotation": "S/S; LOCAL ONLY OR LOCAL & REMOTE (under HS 3B/3A)"
+  },
+  {
+   "tag": "HS 3A",
+   "letters": "HS",
+   "loop": "3A",
+   "lane": "field",
+   "attached_to": "PU-3",
+   "legible": true,
+   "bbox": [
+    462.0,
+    156.1,
+    472.9,
+    167.0
+   ],
+   "annotation": "LOCAL ONLY OR LOCAL & REMOTE (under HS 3B/3A)"
+  },
+  {
+   "tag": "YSX 3",
+   "letters": "YSX",
+   "loop": "3",
+   "lane": "field",
+   "attached_to": "PU-3",
+   "legible": true,
+   "bbox": [
+    485.4,
+    178.3,
+    496.3,
+    189.2
+   ]
+  },
+  {
+   "tag": "HS 4C",
+   "letters": "HS",
+   "loop": "4C",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    648.4,
+    110.6,
+    659.3,
+    121.6
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "YI 4",
+   "letters": "YI",
+   "loop": "4",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    659.3,
+    110.6,
+    670.3,
+    121.6
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "XC 4B",
+   "letters": "XC",
+   "loop": "4B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    625.0,
+    110.6,
+    636.0,
+    121.7
+   ]
+  },
+  {
+   "tag": "XC 4A",
+   "letters": "XC",
+   "loop": "4A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    601.7,
+    133.9,
+    612.7,
+    145.0
+   ]
+  },
+  {
+   "tag": "HS 4A",
+   "letters": "HS",
+   "loop": "4A",
+   "lane": "field",
+   "attached_to": "PU-4",
+   "legible": true,
+   "bbox": [
+    625.1,
+    156.1,
+    636.0,
+    167.0
+   ],
+   "annotation": "LOCAL ONLY OR LOCAL & REMOTE (under HS 4A/4B)"
+  },
+  {
+   "tag": "HS 4B",
+   "letters": "HS",
+   "loop": "4B",
+   "lane": "field",
+   "attached_to": "PU-4",
+   "legible": true,
+   "bbox": [
+    636.0,
+    156.1,
+    647.0,
+    167.0
+   ],
+   "annotation": "S/S; LOCAL ONLY OR LOCAL & REMOTE (under HS 4A/4B)"
+  },
+  {
+   "tag": "YSX 4",
+   "letters": "YSX",
+   "loop": "4",
+   "lane": "field",
+   "attached_to": "PU-4",
+   "legible": true,
+   "bbox": [
+    601.7,
+    178.3,
+    612.7,
+    189.2
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "HS 1B",
+   "letters": "HS",
+   "loop": "1B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    216.2,
+    359.2,
+    227.3,
+    370.1
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "SK 1",
+   "letters": "SK",
+   "loop": "1",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    216.2,
+    370.2,
+    227.3,
+    381.1
+   ]
+  },
+  {
+   "tag": "YI 1B",
+   "letters": "YI",
+   "loop": "1B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    216.2,
+    381.2,
+    227.3,
+    392.2
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YAX 1A",
+   "letters": "YAX",
+   "loop": "1A",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    216.2,
+    392.2,
+    227.3,
+    403.1
+   ],
+   "annotation": "FLT"
+  },
+  {
+   "tag": "XC 1B",
+   "letters": "XC",
+   "loop": "1B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    239.6,
+    359.2,
+    250.7,
+    370.2
+   ]
+  },
+  {
+   "tag": "XC 1A",
+   "letters": "XC",
+   "loop": "1A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    268.4,
+    359.2,
+    279.4,
+    370.2
+   ]
+  },
+  {
+   "tag": "HS 1A",
+   "letters": "HS",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true,
+   "bbox": [
+    291.8,
+    341.6,
+    302.8,
+    352.6
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "YSX 1B",
+   "letters": "YSX",
+   "loop": "1B",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true,
+   "bbox": [
+    315.2,
+    337.2,
+    326.2,
+    348.1
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YSX 1A",
+   "letters": "YSX",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true,
+   "bbox": [
+    315.2,
+    348.2,
+    326.2,
+    359.2
+   ],
+   "annotation": "FAULT"
+  },
+  {
+   "tag": "SC 1",
+   "letters": "SC",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true,
+   "bbox": [
+    315.2,
+    359.2,
+    326.2,
+    370.1
+   ]
+  },
+  {
+   "tag": "HS 2B",
+   "letters": "HS",
+   "loop": "2B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    259.0,
+    439.3,
+    269.9,
+    450.2
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "SK 2",
+   "letters": "SK",
+   "loop": "2",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    259.0,
+    450.2,
+    269.9,
+    461.3
+   ]
+  },
+  {
+   "tag": "YI 2B",
+   "letters": "YI",
+   "loop": "2B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    259.0,
+    461.3,
+    269.9,
+    472.3
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YAX 2A",
+   "letters": "YAX",
+   "loop": "2A",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    259.0,
+    472.3,
+    269.9,
+    483.2
+   ],
+   "annotation": "FLT"
+  },
+  {
+   "tag": "XC 2B",
+   "letters": "XC",
+   "loop": "2B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    282.2,
+    439.3,
+    293.3,
+    450.2
+   ]
+  },
+  {
+   "tag": "XC 2A",
+   "letters": "XC",
+   "loop": "2A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    311.0,
+    439.3,
+    322.1,
+    450.2
+   ]
+  },
+  {
+   "tag": "HS 2A",
+   "letters": "HS",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true,
+   "bbox": [
+    334.4,
+    421.8,
+    345.4,
+    432.7
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "YSX 2B",
+   "letters": "YSX",
+   "loop": "2B",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true,
+   "bbox": [
+    357.8,
+    417.2,
+    368.8,
+    428.3
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YSX 2A",
+   "letters": "YSX",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true,
+   "bbox": [
+    357.8,
+    428.3,
+    368.8,
+    439.3
+   ],
+   "annotation": "FAULT"
+  },
+  {
+   "tag": "SC 2",
+   "letters": "SC",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true,
+   "bbox": [
+    357.8,
+    439.3,
+    368.8,
+    450.2
+   ]
+  },
+  {
+   "tag": "HS 14B",
+   "letters": "HS",
+   "loop": "14B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    328.4,
+    484.6,
+    339.5,
+    495.6
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "SK 14",
+   "letters": "SK",
+   "loop": "14",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    328.4,
+    495.6,
+    339.5,
+    506.6
+   ]
+  },
+  {
+   "tag": "YI 14B",
+   "letters": "YI",
+   "loop": "14B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    328.4,
+    506.6,
+    339.5,
+    517.6
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YAX 14A",
+   "letters": "YAX",
+   "loop": "14A",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    328.4,
+    517.7,
+    339.5,
+    528.6
+   ],
+   "annotation": "FLT"
+  },
+  {
+   "tag": "XC 14B",
+   "letters": "XC",
+   "loop": "14B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    351.8,
+    484.7,
+    362.9,
+    495.6
+   ]
+  },
+  {
+   "tag": "XC 14A",
+   "letters": "XC",
+   "loop": "14A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    380.6,
+    484.7,
+    391.7,
+    495.6
+   ]
+  },
+  {
+   "tag": "HS 14A",
+   "letters": "HS",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true,
+   "bbox": [
+    404.0,
+    467.2,
+    415.0,
+    478.1
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "YSX 14B",
+   "letters": "YSX",
+   "loop": "14B",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true,
+   "bbox": [
+    427.4,
+    462.6,
+    438.4,
+    473.6
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YSX 14A",
+   "letters": "YSX",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true,
+   "bbox": [
+    427.4,
+    473.6,
+    438.4,
+    484.6
+   ],
+   "annotation": "FAULT"
+  },
+  {
+   "tag": "SC 14",
+   "letters": "SC",
+   "loop": "14",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true,
+   "bbox": [
+    427.4,
+    484.6,
+    438.4,
+    495.6
+   ]
+  },
+  {
+   "tag": "YSX 15B",
+   "letters": "YSX",
+   "loop": "15B",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true,
+   "bbox": [
+    537.1,
+    443.0,
+    548.0,
+    454.1
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YSX 15A",
+   "letters": "YSX",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true,
+   "bbox": [
+    537.1,
+    454.1,
+    548.0,
+    465.0
+   ],
+   "annotation": "FAULT"
+  },
+  {
+   "tag": "SC 15",
+   "letters": "SC",
+   "loop": "15",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true,
+   "bbox": [
+    537.1,
+    465.1,
+    548.0,
+    476.0
+   ]
+  },
+  {
+   "tag": "HS 15A",
+   "letters": "HS",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true,
+   "bbox": [
+    560.5,
+    447.6,
+    571.4,
+    458.6
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "XC 15A",
+   "letters": "XC",
+   "loop": "15A",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    583.8,
+    465.1,
+    594.8,
+    476.2
+   ]
+  },
+  {
+   "tag": "XC 15B",
+   "letters": "XC",
+   "loop": "15B",
+   "lane": "control panel",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    612.7,
+    465.1,
+    623.6,
+    476.2
+   ]
+  },
+  {
+   "tag": "HS 15B",
+   "letters": "HS",
+   "loop": "15B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    636.0,
+    465.1,
+    647.0,
+    476.0
+   ],
+   "annotation": "S/S"
+  },
+  {
+   "tag": "SK 15",
+   "letters": "SK",
+   "loop": "15",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    636.0,
+    476.0,
+    647.0,
+    487.1
+   ]
+  },
+  {
+   "tag": "YI 15B",
+   "letters": "YI",
+   "loop": "15B",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    636.0,
+    487.1,
+    647.0,
+    498.0
+   ],
+   "annotation": "R.S."
+  },
+  {
+   "tag": "YAX 15A",
+   "letters": "YAX",
+   "loop": "15A",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    636.0,
+    498.1,
+    647.0,
+    509.0
+   ],
+   "annotation": "FLT"
+  }
+ ],
+ "valves": [
+  {
+   "tag": null,
+   "kind": "relief",
+   "actuated": true,
+   "near": "PU-1",
+   "label": "surge anticipating relief globe valve (diaphragm/pilot operated), in dash-dot box 4 on branch of 14\"-CTW-004, discharges to 2\"-CTW-006",
+   "legible": true,
+   "bbox": [
+    352.5,
+    280.5,
+    359,
+    290.5
+   ]
+  },
+  {
+   "tag": null,
+   "kind": "relief",
+   "actuated": true,
+   "near": "PU-1",
+   "label": "surge anticipating relief globe valve (diaphragm/pilot operated), in dash-dot box 4 on branch of 14\"-CTW-003, discharges to 2\"-CTW-005",
+   "legible": true,
+   "bbox": [
+    343,
+    321.5,
+    349.5,
+    331.5
+   ]
+  },
+  {
+   "tag": null,
+   "kind": "relief",
+   "actuated": true,
+   "near": null,
+   "label": "SURGE ANTICIPATING RELIEF VALVE (SINGER MODEL NO. 106-RPS-L&H 2 1/2\") - detail 4",
+   "legible": true,
+   "bbox": [
+    150.5,
+    476.5,
+    157,
+    486.5
+   ]
+  },
+  {
+   "tag": null,
+   "kind": "pressure_regulating",
+   "actuated": true,
+   "near": null,
+   "label": "LOW SURGE PRESSURE PILOT - detail 4",
+   "legible": true,
+   "bbox": [
+    150.5,
+    431,
+    157,
+    441.5
+   ]
+  },
+  {
+   "tag": null,
+   "kind": "pressure_regulating",
+   "actuated": true,
+   "near": null,
+   "label": "HIGH SURGE PRESSURE PILOT - detail 4",
+   "legible": true,
+   "bbox": [
+    150.5,
+    449,
+    157,
+    459.5
+   ]
+  }
+ ],
+ "offpage": [
+  {
+   "text": "TREATED WATER",
+   "direction": "in",
+   "line": "14\"-TW-002",
+   "bbox": [
+    44.5,
+    245,
+    90,
+    262
+   ]
+  },
+  {
+   "text": "TREATED WATER",
+   "direction": "in",
+   "line": "14\"-TW-001",
+   "bbox": [
+    44.5,
+    266,
+    90,
+    282.5
+   ]
+  },
+  {
+   "text": "CONTAMINATED WATER",
+   "direction": "out",
+   "line": "14\"-CTW-004",
+   "bbox": [
+    44.5,
+    286.5,
+    96.5,
+    303
+   ]
+  },
+  {
+   "text": "CONTAMINATED WATER",
+   "direction": "out",
+   "line": "14\"-CTW-003",
+   "bbox": [
+    44.5,
+    307,
+    96.5,
+    324
+   ]
+  },
+  {
+   "text": "RAW WATER",
+   "direction": "out",
+   "line": "4\"-RW-006",
+   "bbox": [
+    454,
+    256.5,
+    500,
+    272.5
+   ]
+  }
+ ],
+ "flow_edges": [
+  {
+   "from": "PU-3",
+   "to": "RAW WATER",
+   "direction": "known",
+   "via": "2\"-RW-004 -> 4\"-RW-006"
+  },
+  {
+   "from": "PU-4",
+   "to": "RAW WATER",
+   "direction": "known",
+   "via": "2\"-RW-005 -> 4\"-RW-006"
+  },
+  {
+   "from": "PU-1",
+   "to": "CONTAMINATED WATER",
+   "direction": "known",
+   "via": "6\"/8\"-CTW-007 -> 14\"-CTW-003"
+  },
+  {
+   "from": "PU-2",
+   "to": "CONTAMINATED WATER",
+   "direction": "known",
+   "via": "6\"/8\"-CTW-008 -> 14\"-CTW-003"
+  },
+  {
+   "from": "PU-14",
+   "to": "CONTAMINATED WATER",
+   "direction": "known",
+   "via": "6\"/8\"-CTW-009 -> 14\"-CTW-004"
+  },
+  {
+   "from": "PU-15",
+   "to": "CONTAMINATED WATER",
+   "direction": "known",
+   "via": "6\"/8\"-CTW-010 -> 14\"-CTW-004"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "HS 3C",
+   "to": "XC 3B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 3B",
+   "to": "XC 3A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 3A",
+   "to": "XC 3A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "YSX 3",
+   "to": "XC 3A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 3A",
+   "to": "PU-3",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 3A",
+   "to": "PU-3",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "PU-3",
+   "to": "YSX 3",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 3A",
+   "to": "YSX 3",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 4C",
+   "to": "XC 4B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 4B",
+   "to": "XC 4A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 4A",
+   "to": "XC 4A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "YSX 4",
+   "to": "XC 4A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 4A",
+   "to": "PU-4",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 4A",
+   "to": "PU-4",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "PU-4",
+   "to": "YSX 4",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 4A",
+   "to": "YSX 4",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 1B",
+   "to": "XC 1B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 1B",
+   "to": "XC 1A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 1A",
+   "to": "XC 1A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 1A",
+   "to": "SC 1",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 1A",
+   "to": "SC 1",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "SC 1",
+   "to": "PU-1",
+   "line": "dashed"
+  },
+  {
+   "from": "HS 2B",
+   "to": "XC 2B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 2B",
+   "to": "XC 2A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 2A",
+   "to": "XC 2A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 2A",
+   "to": "SC 2",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 2A",
+   "to": "SC 2",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "SC 2",
+   "to": "PU-2",
+   "line": "dashed"
+  },
+  {
+   "from": "HS 14B",
+   "to": "XC 14B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 14B",
+   "to": "XC 14A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 14A",
+   "to": "XC 14A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 14A",
+   "to": "SC 14",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 14A",
+   "to": "SC 14",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "SC 14",
+   "to": "PU-14",
+   "line": "dashed"
+  },
+  {
+   "from": "HS 15B",
+   "to": "XC 15B",
+   "line": "dashed"
+  },
+  {
+   "from": "XC 15B",
+   "to": "XC 15A",
+   "line": "communication"
+  },
+  {
+   "from": "HS 15A",
+   "to": "XC 15A",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "XC 15A",
+   "to": "SC 15",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "HS 15A",
+   "to": "SC 15",
+   "line": "dashed",
+   "via": "interconnect"
+  },
+  {
+   "from": "SC 15",
+   "to": "PU-15",
+   "line": "dashed"
+  }
+ ],
+ "loops": [],
+ "io_points": [
+  {
+   "tag": "HS 3C",
+   "signal": "DO",
+   "panel": "XC 3B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 3A",
+   "signal": "COMM",
+   "panel": "XC 3B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 3B",
+   "signal": "COMM",
+   "panel": "XC 3A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 3A",
+   "signal": "DO",
+   "panel": "XC 3A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "YSX 3",
+   "signal": "DI",
+   "panel": "XC 3A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "PU-3",
+   "signal": "DO",
+   "panel": "XC 3A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 4C",
+   "signal": "DO",
+   "panel": "XC 4B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 4A",
+   "signal": "COMM",
+   "panel": "XC 4B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 4B",
+   "signal": "COMM",
+   "panel": "XC 4A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 4A",
+   "signal": "DO",
+   "panel": "XC 4A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "YSX 4",
+   "signal": "DI",
+   "panel": "XC 4A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "PU-4",
+   "signal": "DO",
+   "panel": "XC 4A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 1B",
+   "signal": "DO",
+   "panel": "XC 1B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 1A",
+   "signal": "COMM",
+   "panel": "XC 1B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 1B",
+   "signal": "COMM",
+   "panel": "XC 1A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 1A",
+   "signal": "DO",
+   "panel": "XC 1A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "SC 1",
+   "signal": "AO",
+   "panel": "XC 1A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 2B",
+   "signal": "DO",
+   "panel": "XC 2B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 2A",
+   "signal": "COMM",
+   "panel": "XC 2B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 2B",
+   "signal": "COMM",
+   "panel": "XC 2A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 2A",
+   "signal": "DO",
+   "panel": "XC 2A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "SC 2",
+   "signal": "AO",
+   "panel": "XC 2A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 14B",
+   "signal": "DO",
+   "panel": "XC 14B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 14A",
+   "signal": "COMM",
+   "panel": "XC 14B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 14B",
+   "signal": "COMM",
+   "panel": "XC 14A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 14A",
+   "signal": "DO",
+   "panel": "XC 14A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "SC 14",
+   "signal": "AO",
+   "panel": "XC 14A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 15B",
+   "signal": "DO",
+   "panel": "XC 15B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 15A",
+   "signal": "COMM",
+   "panel": "XC 15B",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "XC 15B",
+   "signal": "COMM",
+   "panel": "XC 15A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "HS 15A",
+   "signal": "DO",
+   "panel": "XC 15A",
+   "basis": "isa_rule"
+  },
+  {
+   "tag": "SC 15",
+   "signal": "AO",
+   "panel": "XC 15A",
+   "basis": "isa_rule"
+  }
+ ],
+ "notes": "Read from vector renders at zoom 8-14 (no text layer). Views keyed: 1 PUMPING STATION 1, 2 PUMPING STATION 2, 3 MILL POND DISCHARGE, 4 SURGE ANTICIPATION RELIEF VALVE - DETAIL. Legends, title and revision blocks ignored. Drawing number read in title block: 10-1357-02 M773, rev A.\nBUBBLE COUNT: vector scan finds 52 circles of 11 pt diameter: 8 are legend symbols, 2 are the \"4\" detail callouts on the CTW lines (bar + \"4\"/\"-\", not instruments), leaving 42 instrument bubbles: 20 with a horizontal bar (control room: HS nB/SK n/YI nB/YAX nA stacks for PU-1, 2, 14, 15 plus YI 3, HS 3C, HS 4C, YI 4) and 22 plain (field). Plus 12 XC CONTROL PANEL symbols (square with diamond and bar; legend calls it CONTROL PANEL) keyed as instruments with lane \"control panel\" per the reader convention. Total 54 instruments. The four 14.5 pt circles are view title callouts.\nEQUIPMENT: PU-3 and PU-4 (centrifugal, \"PUMP ... 100 GPM 20 PSI\", in the SEA CAN) and submersible pumps PU-1, PU-2, PU-14, PU-15 in casings in the Ruttan open pit. \"PUMP\" is generic so no alt_tags. Not keyed per convention: MILL POND (drawn as an open-top box but named a pond), RAW WATER POND, BREHAUT LAKE, RUTTAN OPEN PIT, SEA CAN (an enclosure), the 4\" FOOT VALVE (manual, untagged), the reducers and the manual globe/gate/check/needle valves.\nVALVES (no tagged valves on the sheet): keyed only valves drawn with a diaphragm (dome) actuator: the two surge anticipating relief globe valves inside the dash-dot \"4\" boxes on the 14\"-CTW-004 and 14\"-CTW-003 branches, and in detail 4 the surge anticipating relief valve (Singer 106-RPS-L&H 2 1/2\") plus the LOW and HIGH SURGE PRESSURE PILOTs. These are self-operated hydraulic (pilot/diaphragm) valves, not motor or solenoid valves. If the adjudicator rules that self-operated valves are not \"actuated\", drop all five and the list is empty. The detail 4 valve is the typical for the two boxed valves, not a third physical valve. It is keyed only because every view had to be keyed. \"near\" is the geometrically closest equipment (PU-1 for both boxed valves). By process connectivity the CTW-004 valve serves the PU-14/PU-15 header and the CTW-003 valve serves the PU-1/PU-2 header. Detail-view valves have near = null because there is no equipment in that view. Not keyed: the T-stem valve in the detail pilot circuit. The drawing legend names that symbol \"CONTROL VALVE\", but the T is a manual operator: the adjustable flow-control (speed) valve of the Singer pilot trim, untagged and not powered. The N.O./N.C. valves are needle valves (legend) and are not keyed.\nOFFPAGE: two connectors both read \"TREATED WATER\" (in, on 14\"-TW-002 and 14\"-TW-001, both run to the MILL POND) and two both read \"CONTAMINATED WATER\" (out, on 14\"-CTW-004 and 14\"-CTW-003). The line numbers are added in a \"line\" field only to tell them apart; they are not part of the connector text. RAW WATER (out, 4\"-RW-006).\nFLOW EDGES: PS2: pond -> foot valve -> 4\"-RW-001 -> header -> 2\"-RW-002/003 -> PU-3/PU-4 (suction from top) -> check + gate -> 2\"-RW-004/005 -> header -> 4\"-RW-006 -> RAW WATER (out). The pond is not keyed, so there is no edge into the pumps. PS1: PU-1/PU-2 -> 6\"-CTW-007/008 -> 8\"x6\" -> 8\" -> globe valve -> 14\"x8\" -> 14\"-CTW-003 -> lower CONTAMINATED WATER. PU-14/PU-15 -> CTW-009/010 -> 14\"-CTW-004 -> upper CONTAMINATED WATER. The 2\" lines cross the headers with hops (not connected). Because the two CONTAMINATED WATER connectors share one text, all four edges point to \"CONTAMINATED WATER\". The surge relief branches (header -> gate -> surge valve -> 2\"-CTW-005/006 -> open pit) give no edge: the valves have tag null and cannot be referenced, and the pit is not keyed. TREATED WATER -> MILL POND, and MILL POND -> 14\"-TW-003/004 (gravity discharge) -> BREHAUT LAKE, give no edges (ponds/lakes not keyed). Detail 4 has no keyed endpoints.\nSIGNAL EDGES: only drawn lines. The untagged \"I\" INTERCONNECT diamonds are treated as transparent junctions: every pair of keyed items joined through one diamond gets an edge (marked \"via\": \"interconnect\"). That gives 6 pairs per PS2 pump (XC nA, HS nA, YSX n, pump) and 3 per PS1 pump (XC nA, HS nA, SC n). Solid lines with small circles between XC nB and XC nA are COMMUNICATION LINEs (legend) and are keyed as software/comm links. The dashed line runs through SC n into the pump motor (SC n -> PU-n). No line is drawn to these stacked/touching bubbles, so they get no edge: YSX nB/YSX nA stacked on SC n; SK n, YI nB, YAX nA stacked under HS nB; HS 3B beside HS 3A; HS 4B beside HS 4A; YI 3 beside HS 3C; YI 4 beside HS 4C. They are evidently wired with the bubble they touch (same station), but no line is drawn.\nLOOPS: none. The sheet has no measurement/transmitter: only hand switches, speed stations, speed controls (VFDs) and status event switches/indicators/alarms. Motor control chains (HS/SK -> XC -> SC -> pump) are not measurement loops.\nIO_POINTS: no PLC or I/O lanes. Per the reader convention the XC control panels are the panels, with one row per keyed device reached by a drawn signal line entering the panel. Devices behind an interconnect diamond are each counted as one signal. The comm link between XC nB and XC nA is entered once for each panel (COMM, tag = the other panel). Types follow the spec rules (basis isa_rule; no signal type is written): HS -> DO (the spec lists HS under commands, even though a hand switch is physically a PLC input), YSX -> DI, SC -> AO (speed setpoint to drive), pump motor PU-3/PU-4 reached through the interconnect -> DO (start/stop command), comm link -> COMM. Stacked bubbles without a drawn line are excluded (see above).\nLANES: bar = control room (legend: CONTROL/ELECTRICAL ROOM DEVICE), plain = field (FIELD MOUNTED DEVICE), XC = control panel. attached_to is null for control-room and panel items (lane bubbles) and is the served pump for field items."
+}

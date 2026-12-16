@@ -1,0 +1,81 @@
+{
+ "equipment": {
+  "precision": 0.6,
+  "recall": 1.0,
+  "f1": 0.75,
+  "tp": 6,
+  "pred": 10,
+  "key": 6
+ },
+ "instruments": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 54,
+  "pred": 54,
+  "key": 54,
+  "attached_to_accuracy": 1.0,
+  "lane_field_accuracy": 0.407,
+  "lane_name_accuracy": 0.0
+ },
+ "valves": {
+  "precision": 0.0,
+  "recall": 1.0,
+  "f1": 0.0,
+  "tp": 0,
+  "pred": 2,
+  "key": 0
+ },
+ "offpage": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 3,
+  "pred": 3,
+  "key": 3
+ },
+ "flow_edges": {
+  "precision": 0.375,
+  "recall": 1.0,
+  "f1": 0.545,
+  "tp": 6,
+  "pred": 16,
+  "key": 6,
+  "direction_accuracy": 1.0
+ },
+ "signal_edges": {
+  "precision": 0.353,
+  "recall": 0.15,
+  "f1": 0.211,
+  "tp": 6,
+  "pred": 17,
+  "key": 40
+ },
+ "loops": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 0,
+  "pred": 0,
+  "key": 0
+ },
+ "io_points": {
+  "precision": 0.429,
+  "recall": 0.562,
+  "f1": 0.486,
+  "tp": 18,
+  "pred": 42,
+  "key": 32,
+  "signal_type_accuracy": 0.556,
+  "panel_accuracy": 1.0
+ },
+ "macro_f1": 0.665,
+ "scored_lists": [
+  "equipment",
+  "instruments",
+  "offpage",
+  "flow_edges",
+  "signal_edges",
+  "io_points"
+ ]
+}

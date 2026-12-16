@@ -1,0 +1,962 @@
+{
+  "sheet_id": "R1",
+  "drawing": "M701",
+  "keyed_by": "reader A agent (Claude), 2026-12-16",
+  "checked_by": null,
+  "equipment": [
+    {
+      "tag": "REACTOR 1",
+      "kind": "tank",
+      "label": "REACTOR 1 V=20,000 USGAL",
+      "legible": true,
+      "bbox": [
+        338.6,
+        889.7,
+        743.3,
+        1007.2
+      ]
+    },
+    {
+      "tag": "REACTOR 2",
+      "kind": "tank",
+      "label": "REACTOR 2 V=20,000 USGAL",
+      "legible": true,
+      "bbox": [
+        338.6,
+        442.2,
+        743.3,
+        559.7
+      ]
+    },
+    {
+      "tag": "STORAGE 1",
+      "kind": "tank",
+      "label": "STORAGE 1 V=25,000 USGAL",
+      "legible": true,
+      "bbox": [
+        1094.6,
+        201.8,
+        1198.7,
+        344.9
+      ]
+    },
+    {
+      "tag": "STORAGE 2",
+      "kind": "tank",
+      "label": "STORAGE 2 V=25,000 USGAL",
+      "legible": true,
+      "bbox": [
+        1250.9,
+        902.3,
+        1354.9,
+        1045.4
+      ]
+    },
+    {
+      "tag": "AG-1",
+      "kind": "mixer",
+      "label": "AGITATOR AG-1",
+      "legible": true,
+      "alt_tags": [
+        "AGITATOR"
+      ],
+      "bbox": [
+        1154.0,
+        136.0,
+        1187.5,
+        280.0
+      ]
+    },
+    {
+      "tag": "AG-2",
+      "kind": "mixer",
+      "label": "AGITATOR AG-2",
+      "legible": true,
+      "alt_tags": [
+        "AGITATOR"
+      ],
+      "bbox": [
+        1311.0,
+        836.0,
+        1343.8,
+        982.0
+      ]
+    },
+    {
+      "tag": "R2-1",
+      "kind": "mixer",
+      "label": "R2-1",
+      "legible": true,
+      "bbox": [
+        478.5,
+        385.0,
+        502.5,
+        545.0
+      ]
+    },
+    {
+      "tag": "R2-2",
+      "kind": "mixer",
+      "label": "R2-2",
+      "legible": true,
+      "bbox": [
+        537.3,
+        385.0,
+        561.3,
+        545.0
+      ]
+    },
+    {
+      "tag": "R2-3",
+      "kind": "mixer",
+      "label": "R2-3",
+      "legible": true,
+      "bbox": [
+        599.0,
+        385.0,
+        623.0,
+        545.0
+      ]
+    },
+    {
+      "tag": "R2-4",
+      "kind": "mixer",
+      "label": "R2-4",
+      "legible": true,
+      "bbox": [
+        663.6,
+        385.0,
+        687.6,
+        545.0
+      ]
+    },
+    {
+      "tag": "R1-1",
+      "kind": "mixer",
+      "label": "R1-1",
+      "legible": true,
+      "bbox": [
+        478.5,
+        832.0,
+        502.5,
+        992.0
+      ]
+    },
+    {
+      "tag": "R1-2",
+      "kind": "mixer",
+      "label": "R1-2",
+      "legible": true,
+      "bbox": [
+        537.3,
+        832.0,
+        561.3,
+        992.0
+      ]
+    },
+    {
+      "tag": "R1-3",
+      "kind": "mixer",
+      "label": "R1-3",
+      "legible": true,
+      "bbox": [
+        599.0,
+        832.0,
+        623.0,
+        992.0
+      ]
+    },
+    {
+      "tag": "R1-4",
+      "kind": "mixer",
+      "label": "R1-4",
+      "legible": true,
+      "bbox": [
+        663.6,
+        832.0,
+        687.6,
+        992.0
+      ]
+    },
+    {
+      "tag": "INJECTION PUMP 1",
+      "kind": "pump",
+      "label": "INJECTION PUMP 1",
+      "legible": true,
+      "bbox": [
+        840.0,
+        1022.5,
+        957.5,
+        1057.1
+      ]
+    },
+    {
+      "tag": "INJECTION PUMP 2",
+      "kind": "pump",
+      "label": "INJECTION PUMP 2",
+      "legible": true,
+      "bbox": [
+        840.0,
+        575.0,
+        957.5,
+        609.5
+      ]
+    },
+    {
+      "tag": "SLAKER TRANSFER PUMP",
+      "kind": "pump",
+      "label": "SLAKER TRANSFER PUMP",
+      "legible": true,
+      "bbox": [
+        1418.0,
+        795.0,
+        1535.6,
+        829.2
+      ]
+    },
+    {
+      "tag": "PU-9",
+      "kind": "pump",
+      "label": "PU-9 STORAGE TRANSFER PUMP",
+      "legible": true,
+      "alt_tags": [
+        "STORAGE TRANSFER PUMP"
+      ],
+      "bbox": [
+        1513.6,
+        1024.0,
+        1631.0,
+        1059.7
+      ]
+    },
+    {
+      "tag": "S-1",
+      "kind": "package",
+      "label": "PORTABLE SLAKER S-1 V=23,200 USGAL",
+      "legible": true,
+      "alt_tags": [
+        "PORTABLE SLAKER"
+      ],
+      "bbox": [
+        1335.5,
+        583.3,
+        1678.0,
+        664.0
+      ]
+    },
+    {
+      "tag": "SILO",
+      "kind": "tank",
+      "label": "SILO",
+      "legible": true,
+      "bbox": [
+        1329.1,
+        364.2,
+        1408.6,
+        494.5
+      ]
+    },
+    {
+      "tag": "VIBRATORY BIN DISCHARGER",
+      "kind": "other",
+      "label": "VIBRATORY BIN DISCHARGER",
+      "legible": true,
+      "bbox": [
+        1329.1,
+        398.0,
+        1408.6,
+        448.0
+      ]
+    },
+    {
+      "tag": "ANNEX TANK",
+      "kind": "tank",
+      "label": "ANNEX TANK",
+      "legible": true,
+      "bbox": [
+        1976.6,
+        1105.0,
+        2016.5,
+        1161.0
+      ]
+    },
+    {
+      "tag": "EXPANSION TANK",
+      "kind": "tank",
+      "label": "EXPANSION TANK",
+      "legible": true,
+      "bbox": [
+        1676.3,
+        1242.0,
+        1716.1,
+        1297.0
+      ]
+    },
+    {
+      "tag": "ANNEX S.N.V.",
+      "kind": "other",
+      "label": "ANNEX S.N.V.",
+      "legible": true,
+      "bbox": [
+        1564.2,
+        1256.8,
+        1621.0,
+        1278.0
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "tag": "HS A1",
+      "letters": "HS",
+      "loop": "A1",
+      "lane": "field",
+      "attached_to": "AG-1",
+      "legible": true,
+      "bbox": [
+        1153.6,
+        80.4,
+        1187.5,
+        114.4
+      ]
+    },
+    {
+      "tag": "LT 1",
+      "letters": "LT",
+      "loop": "1",
+      "lane": "field",
+      "attached_to": "STORAGE 1",
+      "legible": true,
+      "bbox": [
+        1086.1,
+        160.8,
+        1120.1,
+        194.8
+      ]
+    },
+    {
+      "tag": "HS R21",
+      "letters": "HS",
+      "loop": "R21",
+      "lane": "field",
+      "attached_to": "R2-1",
+      "legible": true,
+      "bbox": [
+        473.5,
+        330.0,
+        507.5,
+        364.0
+      ]
+    },
+    {
+      "tag": "HS R22",
+      "letters": "HS",
+      "loop": "R22",
+      "lane": "field",
+      "attached_to": "R2-2",
+      "legible": true,
+      "bbox": [
+        532.3,
+        330.0,
+        566.3,
+        364.0
+      ]
+    },
+    {
+      "tag": "HS R23",
+      "letters": "HS",
+      "loop": "R23",
+      "lane": "field",
+      "attached_to": "R2-3",
+      "legible": true,
+      "bbox": [
+        594.0,
+        330.0,
+        628.0,
+        364.0
+      ]
+    },
+    {
+      "tag": "HS R24",
+      "letters": "HS",
+      "loop": "R24",
+      "lane": "field",
+      "attached_to": "R2-4",
+      "legible": true,
+      "bbox": [
+        658.6,
+        330.0,
+        692.5,
+        364.0
+      ]
+    },
+    {
+      "tag": "HS V1",
+      "letters": "HS",
+      "loop": "V1",
+      "lane": "field",
+      "attached_to": "VIBRATORY BIN DISCHARGER",
+      "legible": true,
+      "bbox": [
+        1428.1,
+        410.5,
+        1462.1,
+        444.5
+      ]
+    },
+    {
+      "tag": "HS C1",
+      "letters": "HS",
+      "loop": "C1",
+      "lane": "field",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1512.4,
+        453.5,
+        1546.3,
+        487.4
+      ]
+    },
+    {
+      "tag": "AE 22",
+      "letters": "AE",
+      "loop": "22",
+      "lane": "field",
+      "attached_to": "REACTOR 2",
+      "legible": true,
+      "bbox": [
+        431.8,
+        455.8,
+        465.7,
+        489.7
+      ]
+    },
+    {
+      "tag": "HS S2",
+      "letters": "HS",
+      "loop": "S2",
+      "lane": "field",
+      "attached_to": "INJECTION PUMP 2",
+      "legible": true,
+      "bbox": [
+        798.0,
+        532.3,
+        832.0,
+        566.3
+      ]
+    },
+    {
+      "tag": "HS 5",
+      "letters": "HS",
+      "loop": "5",
+      "lane": "field",
+      "attached_to": "S-1",
+      "legible": true,
+      "bbox": [
+        1350.8,
+        669.7,
+        1384.8,
+        703.7
+      ]
+    },
+    {
+      "tag": "HS S2",
+      "letters": "HS",
+      "loop": "S2",
+      "lane": "field",
+      "attached_to": "SLAKER TRANSFER PUMP",
+      "legible": true,
+      "bbox": [
+        1376.2,
+        751.9,
+        1410.1,
+        785.9
+      ]
+    },
+    {
+      "tag": "HS R11",
+      "letters": "HS",
+      "loop": "R11",
+      "lane": "field",
+      "attached_to": "R1-1",
+      "legible": true,
+      "bbox": [
+        473.5,
+        777.6,
+        507.5,
+        811.6
+      ]
+    },
+    {
+      "tag": "HS R12",
+      "letters": "HS",
+      "loop": "R12",
+      "lane": "field",
+      "attached_to": "R1-2",
+      "legible": true,
+      "bbox": [
+        532.3,
+        777.6,
+        566.3,
+        811.6
+      ]
+    },
+    {
+      "tag": "HS R13",
+      "letters": "HS",
+      "loop": "R13",
+      "lane": "field",
+      "attached_to": "R1-3",
+      "legible": true,
+      "bbox": [
+        594.0,
+        777.6,
+        628.0,
+        811.6
+      ]
+    },
+    {
+      "tag": "HS R14",
+      "letters": "HS",
+      "loop": "R14",
+      "lane": "field",
+      "attached_to": "R1-4",
+      "legible": true,
+      "bbox": [
+        658.6,
+        777.6,
+        692.5,
+        811.6
+      ]
+    },
+    {
+      "tag": "HS A2",
+      "letters": "HS",
+      "loop": "A2",
+      "lane": "field",
+      "attached_to": "AG-2",
+      "legible": true,
+      "bbox": [
+        1309.8,
+        781.0,
+        1343.8,
+        814.9
+      ]
+    },
+    {
+      "tag": "LT 2",
+      "letters": "LT",
+      "loop": "2",
+      "lane": "field",
+      "attached_to": "STORAGE 2",
+      "legible": true,
+      "bbox": [
+        1242.4,
+        861.4,
+        1276.3,
+        895.3
+      ]
+    },
+    {
+      "tag": "AE 12",
+      "letters": "AE",
+      "loop": "12",
+      "lane": "field",
+      "attached_to": "REACTOR 1",
+      "legible": true,
+      "bbox": [
+        432.5,
+        903.4,
+        466.4,
+        937.3
+      ]
+    },
+    {
+      "tag": "HS S1",
+      "letters": "HS",
+      "loop": "S1",
+      "lane": "field",
+      "attached_to": "INJECTION PUMP 1",
+      "legible": true,
+      "bbox": [
+        798.0,
+        979.8,
+        832.0,
+        1013.8
+      ]
+    },
+    {
+      "tag": "HS 9",
+      "letters": "HS",
+      "loop": "9",
+      "lane": "field",
+      "attached_to": "PU-9",
+      "legible": true,
+      "bbox": [
+        1471.4,
+        982.4,
+        1505.4,
+        1016.4
+      ]
+    },
+    {
+      "tag": "FIT 1",
+      "letters": "FIT",
+      "loop": "1",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1089.6,
+        1046.5,
+        1123.6,
+        1080.5
+      ]
+    },
+    {
+      "tag": "FE 1",
+      "letters": "FE",
+      "loop": "1",
+      "lane": "field",
+      "attached_to": "10\"-CTW-003",
+      "legible": true,
+      "bbox": [
+        1089.6,
+        1108.7,
+        1123.6,
+        1142.6
+      ]
+    },
+    {
+      "tag": "FE 2",
+      "letters": "FE",
+      "loop": "2",
+      "lane": "field",
+      "attached_to": "10\"-CTW-004",
+      "legible": true,
+      "bbox": [
+        1089.6,
+        1159.4,
+        1123.6,
+        1193.4
+      ]
+    },
+    {
+      "tag": "FIT 2",
+      "letters": "FIT",
+      "loop": "2",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1089.6,
+        1221.5,
+        1123.6,
+        1255.4
+      ]
+    },
+    {
+      "tag": "PI A2",
+      "letters": "PI",
+      "loop": "A2",
+      "lane": "field",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1654.0,
+        1059.7,
+        1687.9,
+        1093.7
+      ]
+    },
+    {
+      "tag": "HS A5",
+      "letters": "HS",
+      "loop": "A5",
+      "lane": "field",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1898.9,
+        1063.2,
+        1932.8,
+        1097.2
+      ]
+    },
+    {
+      "tag": "PI A1",
+      "letters": "PI",
+      "loop": "A1",
+      "lane": "field",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        1704.2,
+        1092.4,
+        1738.2,
+        1126.3
+      ]
+    }
+  ],
+  "valves": [],
+  "offpage": [
+    {
+      "text": "TREATED WATER M702",
+      "direction": "out",
+      "bbox": [
+        119.5,
+        46.6,
+        258.5,
+        99.0
+      ]
+    },
+    {
+      "text": "TREATED WATER M702",
+      "direction": "out",
+      "bbox": [
+        119.5,
+        114.6,
+        258.5,
+        166.9
+      ]
+    },
+    {
+      "text": "RAW WATER M702",
+      "direction": "in",
+      "bbox": [
+        1980.0,
+        440.1,
+        2119.0,
+        492.5
+      ]
+    },
+    {
+      "text": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "direction": "in",
+      "bbox": [
+        119.4,
+        1287.7,
+        261.2,
+        1384.0
+      ]
+    },
+    {
+      "text": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "direction": "in",
+      "bbox": [
+        119.4,
+        1394.1,
+        261.2,
+        1490.4
+      ]
+    }
+  ],
+  "flow_edges": [
+    {
+      "from": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "to": "FE 1",
+      "direction": "known"
+    },
+    {
+      "from": "FE 1",
+      "to": "REACTOR 1",
+      "direction": "known"
+    },
+    {
+      "from": "CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "to": "FE 2",
+      "direction": "known"
+    },
+    {
+      "from": "FE 2",
+      "to": "REACTOR 2",
+      "direction": "known"
+    },
+    {
+      "from": "REACTOR 1",
+      "to": "TREATED WATER M702",
+      "direction": "known"
+    },
+    {
+      "from": "REACTOR 2",
+      "to": "TREATED WATER M702",
+      "direction": "known"
+    },
+    {
+      "from": "STORAGE 1",
+      "to": "REACTOR 1",
+      "direction": "known"
+    },
+    {
+      "from": "STORAGE 2",
+      "to": "REACTOR 2",
+      "direction": "known"
+    },
+    {
+      "from": "STORAGE 1",
+      "to": "INJECTION PUMP 1",
+      "direction": "known"
+    },
+    {
+      "from": "INJECTION PUMP 1",
+      "to": "REACTOR 1",
+      "direction": "known"
+    },
+    {
+      "from": "STORAGE 2",
+      "to": "INJECTION PUMP 2",
+      "direction": "known"
+    },
+    {
+      "from": "INJECTION PUMP 2",
+      "to": "REACTOR 2",
+      "direction": "known"
+    },
+    {
+      "from": "STORAGE 1",
+      "to": "PU-9",
+      "direction": "known"
+    },
+    {
+      "from": "PU-9",
+      "to": "STORAGE 2",
+      "direction": "known"
+    },
+    {
+      "from": "S-1",
+      "to": "SLAKER TRANSFER PUMP",
+      "direction": "known"
+    },
+    {
+      "from": "SLAKER TRANSFER PUMP",
+      "to": "STORAGE 1",
+      "direction": "known"
+    },
+    {
+      "from": "SLAKER TRANSFER PUMP",
+      "to": "STORAGE 2",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER M702",
+      "to": "SLAKER TRANSFER PUMP",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER M702",
+      "to": "S-1",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER M702",
+      "to": "ANNEX TANK",
+      "direction": "known"
+    },
+    {
+      "from": "SILO",
+      "to": "VIBRATORY BIN DISCHARGER",
+      "direction": "known"
+    },
+    {
+      "from": "VIBRATORY BIN DISCHARGER",
+      "to": "S-1",
+      "direction": "known"
+    },
+    {
+      "from": "ANNEX TANK",
+      "to": "ANNEX S.N.V.",
+      "direction": "known"
+    },
+    {
+      "from": "ANNEX TANK",
+      "to": "EXPANSION TANK",
+      "direction": "unknown"
+    }
+  ],
+  "signal_edges": [
+    {
+      "from": "HS A1",
+      "to": "AG-1"
+    },
+    {
+      "from": "HS A2",
+      "to": "AG-2"
+    },
+    {
+      "from": "HS R11",
+      "to": "R1-1"
+    },
+    {
+      "from": "HS R12",
+      "to": "R1-2"
+    },
+    {
+      "from": "HS R13",
+      "to": "R1-3"
+    },
+    {
+      "from": "HS R14",
+      "to": "R1-4"
+    },
+    {
+      "from": "HS R21",
+      "to": "R2-1"
+    },
+    {
+      "from": "HS R22",
+      "to": "R2-2"
+    },
+    {
+      "from": "HS R23",
+      "to": "R2-3"
+    },
+    {
+      "from": "HS R24",
+      "to": "R2-4"
+    },
+    {
+      "from": "HS S1",
+      "to": "INJECTION PUMP 1"
+    },
+    {
+      "from": "HS S2",
+      "to": "INJECTION PUMP 2"
+    },
+    {
+      "from": "HS S2",
+      "to": "SLAKER TRANSFER PUMP"
+    },
+    {
+      "from": "HS 5",
+      "to": "S-1"
+    },
+    {
+      "from": "HS 9",
+      "to": "PU-9"
+    },
+    {
+      "from": "HS V1",
+      "to": "VIBRATORY BIN DISCHARGER"
+    },
+    {
+      "from": "FE 1",
+      "to": "FIT 1"
+    },
+    {
+      "from": "FE 2",
+      "to": "FIT 2"
+    },
+    {
+      "from": "LT 1",
+      "to": "STORAGE 1"
+    },
+    {
+      "from": "LT 2",
+      "to": "STORAGE 2"
+    }
+  ],
+  "loops": [],
+  "io_points": [],
+  "notes": "Sheet M701 Ruttan Mine WTP as-built. Legends, title, revision and AS-BUILT blocks ignored. INSTRUMENTS: 28 bubbles counted (vector circle detection outside the legend = 28, matches list). Only FIT 1 and FIT 2 carry a horizontal bar (checked in vector data) -> lane 'control room', attached_to null per spec (they read FE 1 on 10\"-CTW-003 and FE 2 on 10\"-CTW-004). All others plain circles -> field. No XC control panel and no PLC/I-O lanes appear in the process area (XC only in legend) -> io_points empty. Duplicate tag on drawing: two separate 'HS S2' bubbles, one at INJECTION PUMP 2 and one at SLAKER TRANSFER PUMP; both keyed as drawn. AE 22 / AE 12: bubble sits on the pH probe symbol labelled AE-22 / AE-12; treated as one instrument each (same normalised tag). PI A1, PI A2: local gauges on the annex pump discharge header, no line number -> attached_to null. HS C1 drives the untagged screw conveyor under the silo and HS A5 drives the untagged annex pump; both devices unnamed so not keyed, attached_to null and no signal edge. VALVES: none keyed. No valve on the sheet carries a tag and none is actuated (the electrically actuated ball valve and pressure regulator appear only in the legend; the 1/2\" valve under PI A2 has a small arrow marker but no actuator; the 1/2\" angle valve near the annex pump is untagged and self-acting). Check, butterfly, gate, ball valves all untagged manual. EQUIPMENT: named items keyed by name; coded items by code with name in alt_tags (PU-9, S-1, AG-1, AG-2). Mixers R1-1..R1-4, R2-1..R2-4 keyed as mixers. SILO and VIBRATORY BIN DISCHARGER keyed as named items (discharger is drawn inside the silo outline with its own motor and HS V1). ANNEX S.N.V. keyed as a named end item (kind other; meaning of S.N.V. not stated on sheet, lower confidence). LIME TRUCK is a vehicle: not keyed, 4\"-L-001 from truck into S-1 gives no edge. S-1 kind 'package' (trailer-mounted portable slaker). OFFPAGE: two 'TREATED WATER M702' connectors (upper fed by 14\"-TW-002 from REACTOR 2, lower by 14\"-TW-001 from REACTOR 1) and two identical 'CONTAMINATED WATER M702 FROM OPEN PIT SUBMERSIBLE PUMPS' connectors (upper = 14\"-CTW-003 to REACTOR 1, lower = 14\"-CTW-004 to REACTOR 2); text includes the 'FROM OPEN PIT SUBMERSIBLE PUMPS' caption under each arrow. Treated water connectors point off-sheet with flow arrows toward them -> out; raw water and contaminated water connect at the arrow tip -> in. FLOW EDGES: traced with vector line data (line jumps = crossings, not junctions). FE 1 / FE 2 treated as the inline flow elements: each bubble is tied by a solid line to the untagged magnetic flow tube (M) on CTW-003 / CTW-004, so connector -> FE -> reactor; if FE is not considered inline the edges collapse to connector -> REACTOR 1 / REACTOR 2. Untagged equipment passed through: screw conveyor (VIBRATORY BIN DISCHARGER -> S-1) and annex pump (ANNEX TANK -> ANNEX S.N.V. / EXPANSION TANK). Raw water: RW-007 tees into LS-013 just upstream of the slaker transfer pump suction (edge to the pump); RW-XXX enters S-1 bottom; RW-008 to ANNEX TANK via hose. LS-018: STORAGE 2 left nozzle -> riser x~1208 -> header y~450 -> riser x~988 -> LS-018 -> REACTOR 2 top. LS-017: STORAGE 1 left nozzle -> REACTOR 1 top. Dead ends ignored: NO BLIND stubs on STORAGE 1, STORAGE 2 and the raw water main, capped 4\" branch on LS-008, hose ends, vents. SIGNAL EDGES: dashed electrical signal lines HS -> driven motor/mixer and FE -> FIT. LT 1 / LT 2 -> STORAGE 1 / STORAGE 2 included because the legend defines that wavy probe line as 'GUIDED WAVE RADAR SIGNAL' (lower confidence). PI A1 / PI A2 dashed connections end on the pipe / an untagged valve -> no edge. The short solid stub on each AE bubble goes nowhere -> no edge. LOOPS: none; no measurement is tied to a controller or final element on this sheet (HS are manual start/stop)."
+}

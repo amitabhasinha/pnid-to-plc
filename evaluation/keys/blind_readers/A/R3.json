@@ -1,0 +1,1414 @@
+{
+  "sheet_id": "R3",
+  "drawing": "M772",
+  "keyed_by": "reader A agent (Claude), 2026-12-16",
+  "checked_by": null,
+  "equipment": [
+    {
+      "tag": "TK-3",
+      "kind": "tank",
+      "label": "REACTOR TANK V=20,000 USGAL",
+      "alt_tags": [
+        "REACTOR TANK"
+      ],
+      "bbox": [
+        113,
+        192,
+        236,
+        231
+      ],
+      "legible": true
+    },
+    {
+      "tag": "TK-4",
+      "kind": "tank",
+      "label": "REACTOR TANK V=20,000 USGAL",
+      "alt_tags": [
+        "REACTOR TANK"
+      ],
+      "bbox": [
+        113,
+        312,
+        236,
+        351
+      ],
+      "legible": true
+    },
+    {
+      "tag": "TK-1",
+      "kind": "tank",
+      "label": "MIXING TANK V=25,000 USGAL",
+      "alt_tags": [
+        "MIXING TANK"
+      ],
+      "bbox": [
+        353,
+        189,
+        392,
+        236
+      ],
+      "legible": true
+    },
+    {
+      "tag": "TK-2",
+      "kind": "tank",
+      "label": "MIXING TANK V=25,000 USGAL",
+      "alt_tags": [
+        "MIXING TANK"
+      ],
+      "bbox": [
+        360,
+        361,
+        399,
+        407
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R1-1",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        150.3,
+        172,
+        167.3,
+        226
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R1-2",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        169.3,
+        172,
+        186.3,
+        226
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R1-3",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        189.2,
+        172,
+        206.2,
+        226
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R1-4",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        210.2,
+        172,
+        227.2,
+        226
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R2-1",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        150.3,
+        292,
+        167.3,
+        346
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R2-2",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        169.3,
+        292,
+        186.3,
+        346
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R2-3",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        189.2,
+        292,
+        206.2,
+        346
+      ],
+      "legible": true
+    },
+    {
+      "tag": "R2-4",
+      "kind": "mixer",
+      "label": null,
+      "alt_tags": [],
+      "bbox": [
+        210.2,
+        292,
+        227.2,
+        346
+      ],
+      "legible": true
+    },
+    {
+      "tag": "AG-1",
+      "kind": "mixer",
+      "label": "AGITATOR",
+      "alt_tags": [
+        "AGITATOR"
+      ],
+      "bbox": [
+        366,
+        166,
+        395,
+        214
+      ],
+      "legible": true
+    },
+    {
+      "tag": "AG-2",
+      "kind": "mixer",
+      "label": "AGITATOR",
+      "alt_tags": [
+        "AGITATOR"
+      ],
+      "bbox": [
+        373,
+        338,
+        401,
+        386
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-6",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=50 USGPM 20 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        280,
+        207,
+        320,
+        221
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-8",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=50 USGPM 20 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        276,
+        330,
+        316,
+        342
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-9",
+      "kind": "pump",
+      "label": "(SYSTEM INTERCONNECT) PROGRESSIVE CAVITY PUMP Q=250 USGPM 25 PSI",
+      "alt_tags": [
+        "(SYSTEM INTERCONNECT) PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        336,
+        300,
+        375,
+        312
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-5",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        471,
+        185,
+        511,
+        197
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-12",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        471,
+        212,
+        511,
+        225
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-7",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        481,
+        330,
+        521,
+        342
+      ],
+      "legible": true
+    },
+    {
+      "tag": "PU-13",
+      "kind": "pump",
+      "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI",
+      "alt_tags": [
+        "PROGRESSIVE CAVITY PUMP"
+      ],
+      "bbox": [
+        481,
+        356,
+        521,
+        369
+      ],
+      "legible": true
+    },
+    {
+      "tag": "S-1",
+      "kind": "other",
+      "label": "PORTABLE SLAKER V=23,200 USGAL",
+      "alt_tags": [
+        "PORTABLE SLAKER"
+      ],
+      "bbox": [
+        474,
+        233,
+        585,
+        261
+      ],
+      "legible": true
+    },
+    {
+      "tag": "S-2",
+      "kind": "other",
+      "label": "PORTABLE SLAKER V=23,200 USGAL",
+      "alt_tags": [
+        "PORTABLE SLAKER"
+      ],
+      "bbox": [
+        476,
+        377,
+        588,
+        404
+      ],
+      "legible": true
+    },
+    {
+      "tag": "GR-1",
+      "kind": "other",
+      "label": "GRIT REMOVER",
+      "alt_tags": [
+        "GRIT REMOVER"
+      ],
+      "bbox": [
+        442,
+        275,
+        484,
+        310
+      ],
+      "legible": true
+    },
+    {
+      "tag": "GR-2",
+      "kind": "other",
+      "label": "GRIT REMOVER",
+      "alt_tags": [
+        "GRIT REMOVER"
+      ],
+      "bbox": [
+        449,
+        414,
+        491,
+        448
+      ],
+      "legible": true
+    }
+  ],
+  "instruments": [
+    {
+      "tag": "SC 5",
+      "letters": "SC",
+      "loop": "5",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        530.5,
+        148.0,
+        541.4,
+        158.9
+      ]
+    },
+    {
+      "tag": "HS A1",
+      "letters": "HS",
+      "loop": "A1",
+      "lane": "field",
+      "attached_to": "AG-1",
+      "legible": true,
+      "bbox": [
+        366.0,
+        149.9,
+        376.9,
+        160.8
+      ]
+    },
+    {
+      "tag": "HS R11",
+      "letters": "HS",
+      "loop": "R11",
+      "lane": "field",
+      "attached_to": "R1-1",
+      "legible": true,
+      "bbox": [
+        156.8,
+        155.8,
+        167.8,
+        166.7
+      ]
+    },
+    {
+      "tag": "HS R12",
+      "letters": "HS",
+      "loop": "R12",
+      "lane": "field",
+      "attached_to": "R1-2",
+      "legible": true,
+      "bbox": [
+        175.8,
+        155.8,
+        186.7,
+        166.7
+      ]
+    },
+    {
+      "tag": "HS R13",
+      "letters": "HS",
+      "loop": "R13",
+      "lane": "field",
+      "attached_to": "R1-3",
+      "legible": true,
+      "bbox": [
+        195.7,
+        155.8,
+        206.8,
+        166.7
+      ]
+    },
+    {
+      "tag": "HS R14",
+      "letters": "HS",
+      "loop": "R14",
+      "lane": "field",
+      "attached_to": "R1-4",
+      "legible": true,
+      "bbox": [
+        216.7,
+        155.8,
+        227.6,
+        166.7
+      ]
+    },
+    {
+      "tag": "HS 6",
+      "letters": "HS",
+      "loop": "6",
+      "lane": "field",
+      "attached_to": "PU-6",
+      "legible": true,
+      "bbox": [
+        281.3,
+        159.7,
+        292.2,
+        170.6
+      ]
+    },
+    {
+      "tag": "SC 6",
+      "letters": "SC",
+      "loop": "6",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        292.3,
+        159.7,
+        303.2,
+        170.6
+      ]
+    },
+    {
+      "tag": "FS 5",
+      "letters": "FS",
+      "loop": "5",
+      "lane": "field",
+      "attached_to": "PU-5",
+      "legible": true,
+      "bbox": [
+        512.5,
+        163.4,
+        523.4,
+        174.4
+      ]
+    },
+    {
+      "tag": "FS 6",
+      "letters": "FS",
+      "loop": "6",
+      "lane": "field",
+      "attached_to": "PU-6",
+      "legible": true,
+      "bbox": [
+        297.0,
+        175.0,
+        307.9,
+        185.9
+      ]
+    },
+    {
+      "tag": "LT 1",
+      "letters": "LT",
+      "loop": "1",
+      "lane": "field",
+      "attached_to": "TK-1",
+      "legible": true,
+      "bbox": [
+        344.5,
+        177.8,
+        355.4,
+        188.8
+      ]
+    },
+    {
+      "tag": "HS 5",
+      "letters": "HS",
+      "loop": "5",
+      "lane": "field",
+      "attached_to": "PU-5",
+      "legible": true,
+      "bbox": [
+        549.7,
+        180.5,
+        560.8,
+        191.4
+      ]
+    },
+    {
+      "tag": "HS 12",
+      "letters": "HS",
+      "loop": "12",
+      "lane": "field",
+      "attached_to": "PU-12",
+      "legible": true,
+      "bbox": [
+        560.8,
+        180.5,
+        571.7,
+        191.4
+      ]
+    },
+    {
+      "tag": "SK 1",
+      "letters": "SK",
+      "loop": "1",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        571.8,
+        180.5,
+        582.7,
+        191.4
+      ]
+    },
+    {
+      "tag": "FS 12",
+      "letters": "FS",
+      "loop": "12",
+      "lane": "field",
+      "attached_to": "PU-12",
+      "legible": true,
+      "bbox": [
+        517.2,
+        192.7,
+        528.1,
+        203.6
+      ]
+    },
+    {
+      "tag": "AE 12",
+      "letters": "AE",
+      "loop": "12",
+      "lane": "field",
+      "attached_to": "TK-3",
+      "legible": true,
+      "bbox": [
+        143.3,
+        196.4,
+        154.2,
+        207.4
+      ]
+    },
+    {
+      "tag": "SC 12",
+      "letters": "SC",
+      "loop": "12",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        530.5,
+        200.2,
+        541.4,
+        211.1
+      ]
+    },
+    {
+      "tag": "AE 11",
+      "letters": "AE",
+      "loop": "11",
+      "lane": "field",
+      "attached_to": "10\"-CTW-003",
+      "legible": true,
+      "bbox": [
+        296.8,
+        229.6,
+        307.8,
+        240.5
+      ]
+    },
+    {
+      "tag": "FE 1",
+      "letters": "FE",
+      "loop": "1",
+      "lane": "field",
+      "attached_to": "10\"-CTW-003",
+      "legible": true,
+      "bbox": [
+        313.7,
+        235.8,
+        324.7,
+        246.7
+      ]
+    },
+    {
+      "tag": "FIT 1",
+      "letters": "FIT",
+      "loop": "1",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        300.4,
+        248.8,
+        311.3,
+        259.7
+      ]
+    },
+    {
+      "tag": "AIT 1",
+      "letters": "AIT",
+      "loop": "1",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        203.3,
+        257.9,
+        214.2,
+        268.8
+      ]
+    },
+    {
+      "tag": "HS S1",
+      "letters": "HS",
+      "loop": "S1",
+      "lane": "field",
+      "attached_to": "S-1",
+      "legible": true,
+      "bbox": [
+        569.4,
+        265.7,
+        580.3,
+        276.7
+      ]
+    },
+    {
+      "tag": "HS G1",
+      "letters": "HS",
+      "loop": "G1",
+      "lane": "field",
+      "attached_to": "GR-1",
+      "legible": true,
+      "bbox": [
+        501.0,
+        275.3,
+        511.9,
+        286.2
+      ]
+    },
+    {
+      "tag": "HS R21",
+      "letters": "HS",
+      "loop": "R21",
+      "lane": "field",
+      "attached_to": "R2-1",
+      "legible": true,
+      "bbox": [
+        156.8,
+        276.0,
+        167.8,
+        287.0
+      ]
+    },
+    {
+      "tag": "HS R22",
+      "letters": "HS",
+      "loop": "R22",
+      "lane": "field",
+      "attached_to": "R2-2",
+      "legible": true,
+      "bbox": [
+        175.8,
+        276.0,
+        186.7,
+        287.0
+      ]
+    },
+    {
+      "tag": "HS R23",
+      "letters": "HS",
+      "loop": "R23",
+      "lane": "field",
+      "attached_to": "R2-3",
+      "legible": true,
+      "bbox": [
+        195.7,
+        276.0,
+        206.8,
+        287.0
+      ]
+    },
+    {
+      "tag": "HS R24",
+      "letters": "HS",
+      "loop": "R24",
+      "lane": "field",
+      "attached_to": "R2-4",
+      "legible": true,
+      "bbox": [
+        216.7,
+        276.0,
+        227.6,
+        287.0
+      ]
+    },
+    {
+      "tag": "HS 8",
+      "letters": "HS",
+      "loop": "8",
+      "lane": "field",
+      "attached_to": "PU-8",
+      "legible": true,
+      "bbox": [
+        277.2,
+        280.4,
+        288.1,
+        291.4
+      ]
+    },
+    {
+      "tag": "SC 8",
+      "letters": "SC",
+      "loop": "8",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        288.2,
+        280.4,
+        299.2,
+        291.4
+      ]
+    },
+    {
+      "tag": "HS 9",
+      "letters": "HS",
+      "loop": "9",
+      "lane": "field",
+      "attached_to": "PU-9",
+      "legible": true,
+      "bbox": [
+        313.7,
+        286.2,
+        324.7,
+        297.1
+      ]
+    },
+    {
+      "tag": "SC 7",
+      "letters": "SC",
+      "loop": "7",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        540.8,
+        292.8,
+        551.8,
+        303.7
+      ]
+    },
+    {
+      "tag": "FS 8",
+      "letters": "FS",
+      "loop": "8",
+      "lane": "field",
+      "attached_to": "PU-8",
+      "legible": true,
+      "bbox": [
+        292.8,
+        295.2,
+        303.8,
+        306.2
+      ]
+    },
+    {
+      "tag": "FS 7",
+      "letters": "FS",
+      "loop": "7",
+      "lane": "field",
+      "attached_to": "PU-7",
+      "legible": true,
+      "bbox": [
+        522.8,
+        308.3,
+        533.8,
+        319.2
+      ]
+    },
+    {
+      "tag": "AE 22",
+      "letters": "AE",
+      "loop": "22",
+      "lane": "field",
+      "attached_to": "TK-4",
+      "legible": true,
+      "bbox": [
+        143.5,
+        316.8,
+        154.4,
+        327.7
+      ]
+    },
+    {
+      "tag": "HS A2",
+      "letters": "HS",
+      "loop": "A2",
+      "lane": "field",
+      "attached_to": "AG-2",
+      "legible": true,
+      "bbox": [
+        373.0,
+        321.1,
+        383.9,
+        332.0
+      ]
+    },
+    {
+      "tag": "HS 7",
+      "letters": "HS",
+      "loop": "7",
+      "lane": "field",
+      "attached_to": "PU-7",
+      "legible": true,
+      "bbox": [
+        560.0,
+        325.3,
+        571.1,
+        336.4
+      ]
+    },
+    {
+      "tag": "HS 13",
+      "letters": "HS",
+      "loop": "13",
+      "lane": "field",
+      "attached_to": "PU-13",
+      "legible": true,
+      "bbox": [
+        571.1,
+        325.3,
+        582.1,
+        336.4
+      ]
+    },
+    {
+      "tag": "SK 2",
+      "letters": "SK",
+      "loop": "2",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        582.1,
+        325.3,
+        593.0,
+        336.4
+      ]
+    },
+    {
+      "tag": "FS 13",
+      "letters": "FS",
+      "loop": "13",
+      "lane": "field",
+      "attached_to": "PU-13",
+      "legible": true,
+      "bbox": [
+        525.6,
+        338.8,
+        536.5,
+        349.7
+      ]
+    },
+    {
+      "tag": "SC 13",
+      "letters": "SC",
+      "loop": "13",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        540.8,
+        346.4,
+        551.8,
+        357.5
+      ]
+    },
+    {
+      "tag": "LT 2",
+      "letters": "LT",
+      "loop": "2",
+      "lane": "field",
+      "attached_to": "TK-2",
+      "legible": true,
+      "bbox": [
+        351.6,
+        349.1,
+        362.5,
+        360.0
+      ]
+    },
+    {
+      "tag": "AE 21",
+      "letters": "AE",
+      "loop": "21",
+      "lane": "field",
+      "attached_to": "10\"-CTW-003",
+      "legible": true,
+      "bbox": [
+        274.1,
+        352.8,
+        285.1,
+        363.7
+      ]
+    },
+    {
+      "tag": "FE 2",
+      "letters": "FE",
+      "loop": "2",
+      "lane": "field",
+      "attached_to": "10\"-CTW-003",
+      "legible": true,
+      "bbox": [
+        297.4,
+        367.2,
+        308.4,
+        378.1
+      ]
+    },
+    {
+      "tag": "FIT 2",
+      "letters": "FIT",
+      "loop": "2",
+      "lane": "control room",
+      "attached_to": null,
+      "legible": true,
+      "bbox": [
+        312.4,
+        379.4,
+        323.3,
+        390.4
+      ]
+    },
+    {
+      "tag": "HS G2",
+      "letters": "HS",
+      "loop": "G2",
+      "lane": "field",
+      "attached_to": "GR-2",
+      "legible": true,
+      "bbox": [
+        507.4,
+        413.8,
+        518.3,
+        424.8
+      ]
+    },
+    {
+      "tag": "HS S2",
+      "letters": "HS",
+      "loop": "S2",
+      "lane": "field",
+      "attached_to": "S-2",
+      "legible": true,
+      "bbox": [
+        571.6,
+        417.2,
+        582.5,
+        428.2
+      ]
+    }
+  ],
+  "valves": [],
+  "offpage": [
+    {
+      "text": "TREATED WATER",
+      "direction": "out",
+      "bbox": [
+        32,
+        100,
+        78,
+        117
+      ]
+    },
+    {
+      "text": "TREATED WATER",
+      "direction": "out",
+      "bbox": [
+        32,
+        122,
+        78,
+        138
+      ]
+    },
+    {
+      "text": "RAW WATER",
+      "direction": "in",
+      "bbox": [
+        624,
+        185,
+        670,
+        202
+      ]
+    },
+    {
+      "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "direction": "in",
+      "bbox": [
+        359,
+        435,
+        410,
+        463
+      ]
+    },
+    {
+      "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "direction": "in",
+      "bbox": [
+        359,
+        476,
+        410,
+        503
+      ]
+    }
+  ],
+  "flow_edges": [
+    {
+      "from": "TK-3",
+      "to": "TREATED WATER",
+      "direction": "known"
+    },
+    {
+      "from": "TK-4",
+      "to": "TREATED WATER",
+      "direction": "known"
+    },
+    {
+      "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "to": "TK-3",
+      "direction": "known"
+    },
+    {
+      "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+      "to": "TK-4",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER",
+      "to": "S-1",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER",
+      "to": "S-2",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER",
+      "to": "GR-1",
+      "direction": "known"
+    },
+    {
+      "from": "RAW WATER",
+      "to": "GR-2",
+      "direction": "known"
+    },
+    {
+      "from": "S-1",
+      "to": "PU-12",
+      "direction": "known"
+    },
+    {
+      "from": "PU-12",
+      "to": "GR-1",
+      "direction": "known"
+    },
+    {
+      "from": "GR-1",
+      "to": "PU-5",
+      "direction": "known"
+    },
+    {
+      "from": "PU-5",
+      "to": "TK-1",
+      "direction": "known"
+    },
+    {
+      "from": "PU-5",
+      "to": "TK-3",
+      "direction": "known"
+    },
+    {
+      "from": "S-2",
+      "to": "PU-13",
+      "direction": "known"
+    },
+    {
+      "from": "PU-13",
+      "to": "GR-2",
+      "direction": "known"
+    },
+    {
+      "from": "GR-2",
+      "to": "PU-7",
+      "direction": "known"
+    },
+    {
+      "from": "PU-7",
+      "to": "TK-2",
+      "direction": "known"
+    },
+    {
+      "from": "PU-7",
+      "to": "TK-4",
+      "direction": "known"
+    },
+    {
+      "from": "TK-1",
+      "to": "PU-6",
+      "direction": "known"
+    },
+    {
+      "from": "PU-6",
+      "to": "TK-3",
+      "direction": "known"
+    },
+    {
+      "from": "TK-1",
+      "to": "TK-3",
+      "direction": "known"
+    },
+    {
+      "from": "TK-2",
+      "to": "PU-8",
+      "direction": "known"
+    },
+    {
+      "from": "PU-8",
+      "to": "TK-4",
+      "direction": "known"
+    },
+    {
+      "from": "TK-2",
+      "to": "TK-4",
+      "direction": "known"
+    },
+    {
+      "from": "TK-2",
+      "to": "PU-9",
+      "direction": "unknown"
+    },
+    {
+      "from": "PU-9",
+      "to": "TK-1",
+      "direction": "unknown"
+    }
+  ],
+  "signal_edges": [
+    {
+      "from": "HS R11",
+      "to": "R1-1"
+    },
+    {
+      "from": "HS R12",
+      "to": "R1-2"
+    },
+    {
+      "from": "HS R13",
+      "to": "R1-3"
+    },
+    {
+      "from": "HS R14",
+      "to": "R1-4"
+    },
+    {
+      "from": "HS R21",
+      "to": "R2-1"
+    },
+    {
+      "from": "HS R22",
+      "to": "R2-2"
+    },
+    {
+      "from": "HS R23",
+      "to": "R2-3"
+    },
+    {
+      "from": "HS R24",
+      "to": "R2-4"
+    },
+    {
+      "from": "HS A1",
+      "to": "AG-1"
+    },
+    {
+      "from": "HS A2",
+      "to": "AG-2"
+    },
+    {
+      "from": "AE 12",
+      "to": "AIT 1"
+    },
+    {
+      "from": "AE 22",
+      "to": "AIT 1"
+    },
+    {
+      "from": "AE 11",
+      "to": "AIT 1"
+    },
+    {
+      "from": "AE 21",
+      "to": "AIT 1"
+    },
+    {
+      "from": "FE 1",
+      "to": "FIT 1"
+    },
+    {
+      "from": "FE 2",
+      "to": "FIT 2"
+    },
+    {
+      "from": "HS 6",
+      "to": "PU-6"
+    },
+    {
+      "from": "FS 6",
+      "to": "PU-6"
+    },
+    {
+      "from": "HS 8",
+      "to": "PU-8"
+    },
+    {
+      "from": "FS 8",
+      "to": "PU-8"
+    },
+    {
+      "from": "HS 9",
+      "to": "PU-9"
+    },
+    {
+      "from": "FS 5",
+      "to": "SC 5"
+    },
+    {
+      "from": "HS 5",
+      "to": "SC 5"
+    },
+    {
+      "from": "SC 5",
+      "to": "PU-5"
+    },
+    {
+      "from": "SK 1",
+      "to": "SC 5"
+    },
+    {
+      "from": "FS 12",
+      "to": "SC 12"
+    },
+    {
+      "from": "HS 12",
+      "to": "SC 12"
+    },
+    {
+      "from": "SC 12",
+      "to": "PU-12"
+    },
+    {
+      "from": "SK 1",
+      "to": "SC 12"
+    },
+    {
+      "from": "FS 7",
+      "to": "SC 7"
+    },
+    {
+      "from": "HS 7",
+      "to": "SC 7"
+    },
+    {
+      "from": "SC 7",
+      "to": "PU-7"
+    },
+    {
+      "from": "SK 2",
+      "to": "SC 7"
+    },
+    {
+      "from": "FS 13",
+      "to": "SC 13"
+    },
+    {
+      "from": "HS 13",
+      "to": "SC 13"
+    },
+    {
+      "from": "SC 13",
+      "to": "PU-13"
+    },
+    {
+      "from": "SK 2",
+      "to": "SC 13"
+    },
+    {
+      "from": "HS G1",
+      "to": "GR-1"
+    },
+    {
+      "from": "HS G2",
+      "to": "GR-2"
+    },
+    {
+      "from": "HS S1",
+      "to": "S-1"
+    },
+    {
+      "from": "HS S2",
+      "to": "S-2"
+    },
+    {
+      "from": "TK-1",
+      "to": "LT 1"
+    },
+    {
+      "from": "TK-2",
+      "to": "LT 2"
+    }
+  ],
+  "loops": [
+    {
+      "measure": "FS 5",
+      "logic": [
+        "SC 5"
+      ],
+      "final": "PU-5"
+    },
+    {
+      "measure": "FS 12",
+      "logic": [
+        "SC 12"
+      ],
+      "final": "PU-12"
+    },
+    {
+      "measure": "FS 7",
+      "logic": [
+        "SC 7"
+      ],
+      "final": "PU-7"
+    },
+    {
+      "measure": "FS 13",
+      "logic": [
+        "SC 13"
+      ],
+      "final": "PU-13"
+    },
+    {
+      "measure": "FS 6",
+      "logic": [],
+      "final": "PU-6"
+    },
+    {
+      "measure": "FS 8",
+      "logic": [],
+      "final": "PU-8"
+    }
+  ],
+  "io_points": [],
+  "notes": "Sheet M772 rev A (Ruttan Mine WTP, draft tender). No text layer; read from strokes at zoom 8-16. Legends, title and revision blocks ignored. INSTRUMENTS: 46 tagged bubbles (vector count of 11 pt circles in the process area = 46, matches list). 11 carry a horizontal bar (SC 5/6/7/8/12/13, SK 1/2, FIT 1/2, AIT 1) -> lane 'control room'; all others plain circles -> 'field'; attached_to null for control-room bubbles per spec. No control panel (XC, drawn in the legend as a diamond in a square) appears anywhere on the process drawing, so io_points is empty. pH probes labelled AE-11/AE-12/AE-21/AE-22 sit directly under the AE bubbles of the same number: keyed once as the bubble. Magnetic flow meter bodies (M) carry nearby callouts FIT-1 / FIT-2, same tags as the FIT bubbles: not keyed separately and treated as inline instruments skipped in flow_edges. FS 5/6/7/8/12/13 sit on short stubs of the pump discharge risers: attached_to = the pump (alternative would be the discharge line, e.g. 4\"-LS-011 for FS 6). AE 11/FE 1 and AE 21/FE 2 sit on lines labelled 10\"-CTW-003 (the drawing gives that number to both the TK-3 and TK-4 inlet lines). Interconnect diamonds 'I' are untagged and not keyed; signal lines through them are collapsed to edges from each input to the element the diamond feeds: train pumps PU-5/12/7/13 -> FS and HS go via I to the SC bubble, SC drives the pump motor and is linked to the SK speed control station; PU-6/PU-8 -> HS and FS go via I directly to the pump motor. SC 6 and SC 8 only touch HS 6 / HS 8 (paired bubbles) and have no line of their own: no edge. HS R11-R24, HS A1/A2, HS G1/G2, HS S1/S2, HS 9 each have a short dashed line to their mixer/agitator/grit remover/slaker/pump motor. AE 11, AE 12, AE 21, AE 22 all join one dashed network into AIT 1. LT 1 / LT 2 connect to TK-1 / TK-2 with the legend's 'guided wave radar signal' line: keyed as signal edges (could be argued to be the probe itself). VALVES: none tagged; no actuated valves on the process drawing (electrically actuated ball valve and pressure regulator appear only in the legend). OFF-PAGE: two identical 'TREATED WATER' connectors (out; upper fed by 14\"-TW-001 from TK-3, lower by 14\"/10\"-TW-002 from TK-4) and two identical 'CONTAMINATED WATER ... FROM OPEN PIT SUBMERSIBLE PUMPS' connectors (in; upper via 14\"-CTW-004 to TK-3, lower via 14\"-CTW-003 to TK-4); no drawing numbers written in them. RAW WATER is in (line attached at the arrow tip). FLOW: traced end to end. RAW WATER header 4\"-RW-006/007 feeds S-1 and S-2 lower inlets, and via 1\"-RW-008/-009 the grit removers. Lime enters S-1/S-2 upper inlets via 4\"-L-001/L-002 from the LIME truck (vehicle, no edge). Train 1: S-1 -> 4\"-LS-013 -> PU-12 -> 4\"-LS-001 (arrow down) -> GR-1 -> 4\"-LS-003 (arrow up) -> PU-5 -> 4\"-LS-005 -> TK-1 and -> 4\"-LS-015 -> TK-3. Train 2 mirrors it: S-2 -> LS-014 -> PU-13 -> LS-002 -> GR-2 -> LS-004 -> PU-7 -> LS-006 -> TK-2 and -> LS-016 -> TK-4. TK-1 -> LS-009 -> PU-6 -> LS-011 -> TK-3; TK-1 upper nozzle -> LS-017 (arrow) -> TK-3. TK-2 -> LS-010 -> PU-8 -> LS-012 -> TK-4; TK-2 upper nozzle -> LS-018 (arrow) -> TK-4. PU-9 (system interconnect) links TK-2 (4\"-LS-008) and TK-1 (4\"-LS-007); HS 9 is marked F/R (forward/reverse), so both PU-9 edges are direction unknown even though the drawn discharge port faces TK-1. GR-1/GR-2 outlets 'TO WASTE BIN', vents, drains, sample collection points and clean-outs give no edges. LOOPS: no analog control loop is drawn (AIT 1, FIT 1/2, LT 1/2 end at the transmitter). The six flow-switch interlocks (FS -> interconnect -> SC/pump) are keyed as loops; drop them if only modulating loops count. Equipment: mixers R1-1..R1-4 and R2-1..R2-4 on TK-3/TK-4 and agitators AG-1/AG-2 keyed as kind mixer; slakers and grit removers as kind other. Equipment bboxes are hand-measured from renders (+/- 2 pt); instrument bboxes are the exact vector circles."
+}

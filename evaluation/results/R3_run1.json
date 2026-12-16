@@ -1,0 +1,721 @@
+{
+ "equipment": [
+  {
+   "tag": "TK-1",
+   "kind": "tank",
+   "label": "MIXING TANK V=25,000 USGAL"
+  },
+  {
+   "tag": "TK-2",
+   "kind": "tank",
+   "label": "MIXING TANK V=25,000 USGAL"
+  },
+  {
+   "tag": "TK-3",
+   "kind": "tank",
+   "label": "REACTOR TANK V=20,000 USGAL"
+  },
+  {
+   "tag": "TK-4",
+   "kind": "tank",
+   "label": "REACTOR TANK V=20,000 USGAL"
+  },
+  {
+   "tag": "PU-6",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=50 USGPM 20 PSI"
+  },
+  {
+   "tag": "PU-8",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=50 USGPM 20 PSI"
+  },
+  {
+   "tag": "PU-9",
+   "kind": "pump",
+   "label": "(SYSTEM INTERCONNECT) PROGRESSIVE CAVITY PUMP Q=250 USGPM 25 PSI"
+  },
+  {
+   "tag": "PU-5",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI"
+  },
+  {
+   "tag": "PU-12",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI"
+  },
+  {
+   "tag": "PU-7",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI"
+  },
+  {
+   "tag": "PU-13",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP Q=150 USGPM 25 PSI"
+  },
+  {
+   "tag": "S-1",
+   "kind": "package",
+   "label": "PORTABLE SLAKER V=23,200 USGAL"
+  },
+  {
+   "tag": "S-2",
+   "kind": "package",
+   "label": "PORTABLE SLAKER V=23,200 USGAL"
+  },
+  {
+   "tag": "GR-1",
+   "kind": "package",
+   "label": "GRIT REMOVER"
+  },
+  {
+   "tag": "GR-2",
+   "kind": "package",
+   "label": "GRIT REMOVER"
+  },
+  {
+   "tag": "R1-1",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-2",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-3",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R1-4",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "AG-1",
+   "kind": "mixer",
+   "label": "AGITATOR"
+  },
+  {
+   "tag": "R2-1",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-2",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-3",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "R2-4",
+   "kind": "mixer",
+   "label": null
+  },
+  {
+   "tag": "AG-2",
+   "kind": "mixer",
+   "label": "AGITATOR"
+  }
+ ],
+ "instruments": [
+  {
+   "tag": "FE 1",
+   "letters": "FE",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-3 feed)",
+   "legible": true
+  },
+  {
+   "tag": "SK 2",
+   "letters": "SK",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "PU-7/PU-13",
+   "legible": true
+  },
+  {
+   "tag": "HS G2",
+   "letters": "HS",
+   "loop": "G2",
+   "lane": "field",
+   "attached_to": "GR-2",
+   "legible": true
+  },
+  {
+   "tag": "HS S2",
+   "letters": "HS",
+   "loop": "S2",
+   "lane": "field",
+   "attached_to": "S-2",
+   "legible": true
+  },
+  {
+   "tag": "HS A2",
+   "letters": "HS",
+   "loop": "A2",
+   "lane": "field",
+   "attached_to": "AG-2",
+   "legible": true
+  },
+  {
+   "tag": "HS G1",
+   "letters": "HS",
+   "loop": "G1",
+   "lane": "field",
+   "attached_to": "GR-1",
+   "legible": true
+  },
+  {
+   "tag": "HS S1",
+   "letters": "HS",
+   "loop": "S1",
+   "lane": "field",
+   "attached_to": "S-1",
+   "legible": true
+  },
+  {
+   "tag": "SC 7",
+   "letters": "SC",
+   "loop": "7",
+   "lane": "field",
+   "attached_to": "PU-7",
+   "legible": true
+  },
+  {
+   "tag": "SC 13",
+   "letters": "SC",
+   "loop": "13",
+   "lane": "field",
+   "attached_to": "PU-13",
+   "legible": true
+  },
+  {
+   "tag": "HS 13",
+   "letters": "HS",
+   "loop": "13",
+   "lane": "field",
+   "attached_to": "PU-13",
+   "legible": true
+  },
+  {
+   "tag": "HS 7",
+   "letters": "HS",
+   "loop": "7",
+   "lane": "field",
+   "attached_to": "PU-7",
+   "legible": true
+  },
+  {
+   "tag": "SK 1",
+   "letters": "SK",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "PU-5/PU-12",
+   "legible": true
+  },
+  {
+   "tag": "SC 12",
+   "letters": "SC",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "PU-12",
+   "legible": true
+  },
+  {
+   "tag": "HS 12",
+   "letters": "HS",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "PU-12",
+   "legible": true
+  },
+  {
+   "tag": "HS 5",
+   "letters": "HS",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PU-5",
+   "legible": true
+  },
+  {
+   "tag": "HS A1",
+   "letters": "HS",
+   "loop": "A1",
+   "lane": "field",
+   "attached_to": "AG-1",
+   "legible": true
+  },
+  {
+   "tag": "HS 9",
+   "letters": "HS",
+   "loop": "9",
+   "lane": "field",
+   "attached_to": "PU-9",
+   "legible": true
+  },
+  {
+   "tag": "FE 2",
+   "letters": "FE",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-4 feed)",
+   "legible": true
+  },
+  {
+   "tag": "HS R11",
+   "letters": "HS",
+   "loop": "R11",
+   "lane": "field",
+   "attached_to": "R1-1",
+   "legible": true
+  },
+  {
+   "tag": "HS R12",
+   "letters": "HS",
+   "loop": "R12",
+   "lane": "field",
+   "attached_to": "R1-2",
+   "legible": true
+  },
+  {
+   "tag": "HS R13",
+   "letters": "HS",
+   "loop": "R13",
+   "lane": "field",
+   "attached_to": "R1-3",
+   "legible": true
+  },
+  {
+   "tag": "HS R14",
+   "letters": "HS",
+   "loop": "R14",
+   "lane": "field",
+   "attached_to": "R1-4",
+   "legible": true
+  },
+  {
+   "tag": "HS R21",
+   "letters": "HS",
+   "loop": "R21",
+   "lane": "field",
+   "attached_to": "R2-1",
+   "legible": true
+  },
+  {
+   "tag": "HS R22",
+   "letters": "HS",
+   "loop": "R22",
+   "lane": "field",
+   "attached_to": "R2-2",
+   "legible": true
+  },
+  {
+   "tag": "HS R23",
+   "letters": "HS",
+   "loop": "R23",
+   "lane": "field",
+   "attached_to": "R2-3",
+   "legible": true
+  },
+  {
+   "tag": "HS R24",
+   "letters": "HS",
+   "loop": "R24",
+   "lane": "field",
+   "attached_to": "R2-4",
+   "legible": true
+  },
+  {
+   "tag": "HS 8",
+   "letters": "HS",
+   "loop": "8",
+   "lane": "field",
+   "attached_to": "PU-8",
+   "legible": true
+  },
+  {
+   "tag": "SC 8",
+   "letters": "SC",
+   "loop": "8",
+   "lane": "field",
+   "attached_to": "PU-8",
+   "legible": true
+  },
+  {
+   "tag": "HS 6",
+   "letters": "HS",
+   "loop": "6",
+   "lane": "field",
+   "attached_to": "PU-6",
+   "legible": true
+  },
+  {
+   "tag": "SC 6",
+   "letters": "SC",
+   "loop": "6",
+   "lane": "field",
+   "attached_to": "PU-6",
+   "legible": true
+  },
+  {
+   "tag": "AE 21",
+   "letters": "AE",
+   "loop": "21",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-4 feed)",
+   "legible": true
+  },
+  {
+   "tag": "AE 11",
+   "letters": "AE",
+   "loop": "11",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-3 feed)",
+   "legible": true
+  },
+  {
+   "tag": "AE 12",
+   "letters": "AE",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "TK-3",
+   "legible": true
+  },
+  {
+   "tag": "AE 22",
+   "letters": "AE",
+   "loop": "22",
+   "lane": "field",
+   "attached_to": "TK-4",
+   "legible": true
+  },
+  {
+   "tag": "FIT 1",
+   "letters": "FIT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-3 feed)",
+   "legible": true
+  },
+  {
+   "tag": "FIT 2",
+   "letters": "FIT",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003 (TK-4 feed)",
+   "legible": true
+  },
+  {
+   "tag": "AIT 1",
+   "letters": "AIT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "TK-3/TK-4",
+   "legible": true
+  },
+  {
+   "tag": "LT 1",
+   "letters": "LT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "TK-1",
+   "legible": true
+  },
+  {
+   "tag": "LT 2",
+   "letters": "LT",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "TK-2",
+   "legible": true
+  },
+  {
+   "tag": "FS 12",
+   "letters": "FS",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "PU-12",
+   "legible": true
+  },
+  {
+   "tag": "FS 13",
+   "letters": "FS",
+   "loop": "13",
+   "lane": "field",
+   "attached_to": "PU-13",
+   "legible": true
+  },
+  {
+   "tag": "FS 5",
+   "letters": "FS",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PU-5",
+   "legible": true
+  },
+  {
+   "tag": "SC 5",
+   "letters": "SC",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PU-5",
+   "legible": true
+  },
+  {
+   "tag": "FS 6",
+   "letters": "FS",
+   "loop": "6",
+   "lane": "field",
+   "attached_to": "PU-6",
+   "legible": true
+  },
+  {
+   "tag": "FS 8",
+   "letters": "FS",
+   "loop": "8",
+   "lane": "field",
+   "attached_to": "PU-8",
+   "legible": true
+  },
+  {
+   "tag": "FS 7",
+   "letters": "FS",
+   "loop": "7",
+   "lane": "field",
+   "attached_to": "PU-7",
+   "legible": true
+  }
+ ],
+ "valves": [],
+ "offpage": [
+  {
+   "text": "RAW WATER",
+   "direction": "in"
+  },
+  {
+   "text": "LIME",
+   "direction": "in"
+  },
+  {
+   "text": "TO WASTE BIN (GR-1)",
+   "direction": "out"
+  },
+  {
+   "text": "TREATED WATER (14\"-TW-002)",
+   "direction": "out"
+  },
+  {
+   "text": "TREATED WATER (14\"-TW-001)",
+   "direction": "out"
+  },
+  {
+   "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-004)",
+   "direction": "in"
+  },
+  {
+   "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-003)",
+   "direction": "in"
+  }
+ ],
+ "flow_edges": [
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-004)",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS (14\"-CTW-003)",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "TK-3",
+   "to": "TREATED WATER (14\"-TW-001)",
+   "direction": "known"
+  },
+  {
+   "from": "TK-4",
+   "to": "TREATED WATER (14\"-TW-002)",
+   "direction": "known"
+  },
+  {
+   "from": "TK-1",
+   "to": "PU-6",
+   "direction": "known"
+  },
+  {
+   "from": "PU-6",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "TK-2",
+   "to": "PU-8",
+   "direction": "known"
+  },
+  {
+   "from": "PU-8",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "S-1",
+   "to": "PU-12",
+   "direction": "known"
+  },
+  {
+   "from": "PU-12",
+   "to": "GR-1",
+   "direction": "known"
+  },
+  {
+   "from": "GR-1",
+   "to": "PU-5",
+   "direction": "known"
+  },
+  {
+   "from": "PU-5",
+   "to": "TK-1",
+   "direction": "known"
+  },
+  {
+   "from": "PU-5",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "S-2",
+   "to": "PU-13",
+   "direction": "known"
+  },
+  {
+   "from": "PU-13",
+   "to": "GR-2",
+   "direction": "known"
+  },
+  {
+   "from": "GR-2",
+   "to": "PU-7",
+   "direction": "known"
+  },
+  {
+   "from": "PU-7",
+   "to": "TK-2",
+   "direction": "known"
+  },
+  {
+   "from": "TK-2",
+   "to": "PU-9",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "S-1",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "S-2",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "GR-1",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "GR-2",
+   "direction": "known"
+  },
+  {
+   "from": "LIME",
+   "to": "S-1",
+   "direction": "known"
+  },
+  {
+   "from": "LIME",
+   "to": "S-2",
+   "direction": "known"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "AE 11",
+   "to": "FIT 1"
+  },
+  {
+   "from": "HS 12",
+   "to": "HS 5"
+  },
+  {
+   "from": "HS R11",
+   "to": "HS R13"
+  },
+  {
+   "from": "HS R12",
+   "to": "HS R13"
+  },
+  {
+   "from": "HS 6",
+   "to": "SC 6"
+  },
+  {
+   "from": "HS R11",
+   "to": "HS R12"
+  },
+  {
+   "from": "HS R11",
+   "to": "HS R14"
+  },
+  {
+   "from": "HS R12",
+   "to": "HS R14"
+  },
+  {
+   "from": "HS R13",
+   "to": "HS R14"
+  }
+ ],
+ "loops": [
+  {
+   "measure": "FE 1",
+   "logic": [
+    "FIT 1"
+   ],
+   "final": ""
+  },
+  {
+   "measure": "FE 2",
+   "logic": [
+    "FIT 2"
+   ],
+   "final": ""
+  },
+  {
+   "measure": "AE 12",
+   "logic": [
+    "AIT 1"
+   ],
+   "final": ""
+  },
+  {
+   "measure": "AE 22",
+   "logic": [
+    "AIT 1"
+   ],
+   "final": ""
+  }
+ ],
+ "io_points": []
+}

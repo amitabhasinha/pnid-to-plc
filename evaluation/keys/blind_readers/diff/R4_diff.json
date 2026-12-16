@@ -1,0 +1,61 @@
+{
+ "sheet": "R4",
+ "lists": {
+  "equipment": {
+   "agree": 6,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "instruments": {
+   "agree": 54,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "valves": {
+   "agree": 0,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "flow_edges": {
+   "agree": 6,
+   "only_a": [
+    [
+     "PU1",
+     "SURGEANTICIPATINGRELIEFVALVEON14CTW003"
+    ],
+    [
+     "PU14",
+     "SURGEANTICIPATINGRELIEFVALVEON14CTW004"
+    ],
+    [
+     "PU15",
+     "SURGEANTICIPATINGRELIEFVALVEON14CTW004"
+    ],
+    [
+     "PU2",
+     "SURGEANTICIPATINGRELIEFVALVEON14CTW003"
+    ]
+   ],
+   "only_b": []
+  },
+  "signal_edges": {
+   "agree": 40,
+   "only_a": [],
+   "only_b": []
+  },
+  "offpage": {
+   "agree": 3,
+   "only_a": [],
+   "only_b": []
+  },
+  "io_points": {
+   "agree": 32,
+   "only_a": [],
+   "only_b": [],
+   "signal_diff": []
+  }
+ }
+}

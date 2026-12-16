@@ -1,0 +1,112 @@
+{
+ "sheet": "R3",
+ "lists": {
+  "equipment": {
+   "agree": 25,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": [
+    {
+     "tag": "S-1",
+     "attr": "kind",
+     "a": "other",
+     "b": "package",
+     "bbox": [
+      474,
+      233,
+      585,
+      261
+     ]
+    },
+    {
+     "tag": "S-2",
+     "attr": "kind",
+     "a": "other",
+     "b": "package",
+     "bbox": [
+      476,
+      377,
+      588,
+      404
+     ]
+    }
+   ]
+  },
+  "instruments": {
+   "agree": 46,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "valves": {
+   "agree": 0,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "flow_edges": {
+   "agree": 24,
+   "only_a": [
+    [
+     "CONTAMINATEDWATERFROMOPENPITSUBMERSIBLEPUMPS",
+     "TK3"
+    ],
+    [
+     "CONTAMINATEDWATERFROMOPENPITSUBMERSIBLEPUMPS",
+     "TK4"
+    ]
+   ],
+   "only_b": [
+    [
+     "AE11",
+     "FE1"
+    ],
+    [
+     "AE11",
+     "TK3"
+    ],
+    [
+     "AE21",
+     "FE2"
+    ],
+    [
+     "AE21",
+     "TK4"
+    ],
+    [
+     "CONTAMINATEDWATERFROMOPENPITSUBMERSIBLEPUMPS",
+     "FE1"
+    ],
+    [
+     "CONTAMINATEDWATERFROMOPENPITSUBMERSIBLEPUMPS",
+     "FE2"
+    ]
+   ]
+  },
+  "signal_edges": {
+   "agree": 41,
+   "only_a": [
+    [
+     "LT1",
+     "TK1"
+    ],
+    [
+     "LT2",
+     "TK2"
+    ]
+   ],
+   "only_b": []
+  },
+  "offpage": {
+   "agree": 3,
+   "only_a": [],
+   "only_b": []
+  },
+  "io_points": {
+   "agree": 0,
+   "only_a": [],
+   "only_b": [],
+   "signal_diff": []
+  }
+ }
+}

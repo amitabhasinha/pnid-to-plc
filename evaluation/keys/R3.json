@@ -1,0 +1,1441 @@
+{
+ "sheet_id": "R3",
+ "drawing": "M772",
+ "keyed_by": "readers A and B (blind agents, Claude), 2026-12-16",
+ "checked_by": "adjudicated by the orchestrating agent (Claude) against the drawing, 2026-12-16; readers A and B keyed blind",
+ "equipment": [
+  {
+   "tag": "TK-3",
+   "kind": "tank",
+   "label": "REACTOR TANK, V=20,000 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "REACTOR TANK"
+   ],
+   "bbox": [
+    113.2,
+    192.1,
+    235.0,
+    230.0
+   ]
+  },
+  {
+   "tag": "TK-4",
+   "kind": "tank",
+   "label": "REACTOR TANK, V=20,000 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "REACTOR TANK"
+   ],
+   "bbox": [
+    113.2,
+    312.4,
+    235.0,
+    350.4
+   ]
+  },
+  {
+   "tag": "TK-1",
+   "kind": "tank",
+   "label": "MIXING TANK, V=25,000 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "MIXING TANK"
+   ],
+   "bbox": [
+    354.6,
+    189.2,
+    388.3,
+    235.6
+   ]
+  },
+  {
+   "tag": "TK-2",
+   "kind": "tank",
+   "label": "MIXING TANK, V=25,000 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "MIXING TANK"
+   ],
+   "bbox": [
+    361.7,
+    361.0,
+    395.3,
+    406.8
+   ]
+  },
+  {
+   "tag": "R1-1",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    157.3,
+    173.0,
+    167.3,
+    229.0
+   ]
+  },
+  {
+   "tag": "R1-2",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    176.2,
+    173.0,
+    186.2,
+    229.0
+   ]
+  },
+  {
+   "tag": "R1-3",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    196.2,
+    173.0,
+    206.2,
+    229.0
+   ]
+  },
+  {
+   "tag": "R1-4",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    217.1,
+    173.0,
+    227.1,
+    229.0
+   ]
+  },
+  {
+   "tag": "R2-1",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    157.3,
+    293.3,
+    167.3,
+    349.3
+   ]
+  },
+  {
+   "tag": "R2-2",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    176.2,
+    293.3,
+    186.2,
+    349.3
+   ]
+  },
+  {
+   "tag": "R2-3",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    196.2,
+    293.3,
+    206.2,
+    349.3
+   ]
+  },
+  {
+   "tag": "R2-4",
+   "kind": "mixer",
+   "label": null,
+   "legible": true,
+   "bbox": [
+    217.1,
+    293.3,
+    227.1,
+    349.3
+   ]
+  },
+  {
+   "tag": "AG-1",
+   "kind": "mixer",
+   "label": "AGITATOR",
+   "legible": true,
+   "alt_tags": [
+    "AGITATOR"
+   ],
+   "bbox": [
+    366.0,
+    167.5,
+    377.0,
+    215.0
+   ]
+  },
+  {
+   "tag": "AG-2",
+   "kind": "mixer",
+   "label": "AGITATOR",
+   "legible": true,
+   "alt_tags": [
+    "AGITATOR"
+   ],
+   "bbox": [
+    373.0,
+    338.0,
+    384.0,
+    386.0
+   ]
+  },
+  {
+   "tag": "PU-6",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=50 USGPM 20 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    280.5,
+    208.5,
+    319.5,
+    220.5
+   ]
+  },
+  {
+   "tag": "PU-8",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=50 USGPM 20 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    276.0,
+    330.0,
+    316.0,
+    342.0
+   ]
+  },
+  {
+   "tag": "PU-5",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=150 USGPM 25 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    471.5,
+    186.0,
+    510.0,
+    197.5
+   ]
+  },
+  {
+   "tag": "PU-12",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=150 USGPM 25 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    471.5,
+    214.0,
+    510.0,
+    225.5
+   ]
+  },
+  {
+   "tag": "PU-7",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=150 USGPM 25 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    481.5,
+    330.5,
+    520.5,
+    342.5
+   ]
+  },
+  {
+   "tag": "PU-13",
+   "kind": "pump",
+   "label": "PROGRESSIVE CAVITY PUMP, Q=150 USGPM 25 PSI",
+   "legible": true,
+   "alt_tags": [
+    "PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    481.5,
+    356.5,
+    520.5,
+    369.0
+   ]
+  },
+  {
+   "tag": "PU-9",
+   "kind": "pump",
+   "label": "(SYSTEM INTERCONNECT) PROGRESSIVE CAVITY PUMP, Q=250 USGPM 25 PSI",
+   "legible": true,
+   "alt_tags": [
+    "(SYSTEM INTERCONNECT) PROGRESSIVE CAVITY PUMP"
+   ],
+   "bbox": [
+    335.5,
+    300.5,
+    374.5,
+    312.0
+   ]
+  },
+  {
+   "tag": "S-1",
+   "kind": "package",
+   "label": "PORTABLE SLAKER, V=23,200 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "PORTABLE SLAKER"
+   ],
+   "bbox": [
+    465.0,
+    233.5,
+    591.0,
+    261.0
+   ]
+  },
+  {
+   "tag": "S-2",
+   "kind": "package",
+   "label": "PORTABLE SLAKER, V=23,200 USGAL",
+   "legible": true,
+   "alt_tags": [
+    "PORTABLE SLAKER"
+   ],
+   "bbox": [
+    467.0,
+    377.0,
+    593.0,
+    404.5
+   ]
+  },
+  {
+   "tag": "GR-1",
+   "kind": "other",
+   "label": "GRIT REMOVER",
+   "legible": true,
+   "alt_tags": [
+    "GRIT REMOVER"
+   ],
+   "bbox": [
+    443.0,
+    278.0,
+    491.0,
+    310.0
+   ]
+  },
+  {
+   "tag": "GR-2",
+   "kind": "other",
+   "label": "GRIT REMOVER",
+   "legible": true,
+   "alt_tags": [
+    "GRIT REMOVER"
+   ],
+   "bbox": [
+    449.5,
+    416.5,
+    497.5,
+    448.0
+   ]
+  }
+ ],
+ "instruments": [
+  {
+   "tag": "HS R11",
+   "letters": "HS",
+   "loop": "R11",
+   "lane": "field",
+   "attached_to": "R1-1",
+   "legible": true,
+   "bbox": [
+    156.8,
+    155.8,
+    167.8,
+    166.7
+   ]
+  },
+  {
+   "tag": "HS R12",
+   "letters": "HS",
+   "loop": "R12",
+   "lane": "field",
+   "attached_to": "R1-2",
+   "legible": true,
+   "bbox": [
+    175.8,
+    155.8,
+    186.7,
+    166.7
+   ]
+  },
+  {
+   "tag": "HS R13",
+   "letters": "HS",
+   "loop": "R13",
+   "lane": "field",
+   "attached_to": "R1-3",
+   "legible": true,
+   "bbox": [
+    195.7,
+    155.8,
+    206.8,
+    166.7
+   ]
+  },
+  {
+   "tag": "HS R14",
+   "letters": "HS",
+   "loop": "R14",
+   "lane": "field",
+   "attached_to": "R1-4",
+   "legible": true,
+   "bbox": [
+    216.7,
+    155.8,
+    227.6,
+    166.7
+   ]
+  },
+  {
+   "tag": "AE 12",
+   "letters": "AE",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "TK-3",
+   "legible": true,
+   "bbox": [
+    143.3,
+    196.4,
+    154.2,
+    207.4
+   ]
+  },
+  {
+   "tag": "AE 11",
+   "letters": "AE",
+   "loop": "11",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003",
+   "legible": true,
+   "bbox": [
+    296.8,
+    229.6,
+    307.8,
+    240.5
+   ]
+  },
+  {
+   "tag": "FE 1",
+   "letters": "FE",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003",
+   "legible": true,
+   "bbox": [
+    313.7,
+    235.8,
+    324.7,
+    246.7
+   ]
+  },
+  {
+   "tag": "FIT 1",
+   "letters": "FIT",
+   "loop": "1",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    300.4,
+    248.8,
+    311.3,
+    259.7
+   ]
+  },
+  {
+   "tag": "HS 6",
+   "letters": "HS",
+   "loop": "6",
+   "lane": "field",
+   "attached_to": "PU-6",
+   "legible": true,
+   "bbox": [
+    281.3,
+    159.7,
+    292.2,
+    170.6
+   ]
+  },
+  {
+   "tag": "SC 6",
+   "letters": "SC",
+   "loop": "6",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    292.3,
+    159.7,
+    303.2,
+    170.6
+   ]
+  },
+  {
+   "tag": "FS 6",
+   "letters": "FS",
+   "loop": "6",
+   "lane": "field",
+   "attached_to": "PU-6",
+   "legible": true,
+   "bbox": [
+    297.0,
+    175.0,
+    307.9,
+    185.9
+   ]
+  },
+  {
+   "tag": "HS A1",
+   "letters": "HS",
+   "loop": "A1",
+   "lane": "field",
+   "attached_to": "AG-1",
+   "legible": true,
+   "bbox": [
+    366.0,
+    149.9,
+    376.9,
+    160.8
+   ]
+  },
+  {
+   "tag": "LT 1",
+   "letters": "LT",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "TK-1",
+   "legible": true,
+   "bbox": [
+    344.5,
+    177.8,
+    355.4,
+    188.8
+   ]
+  },
+  {
+   "tag": "AIT 1",
+   "letters": "AIT",
+   "loop": "1",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    203.3,
+    257.9,
+    214.2,
+    268.8
+   ]
+  },
+  {
+   "tag": "HS R21",
+   "letters": "HS",
+   "loop": "R21",
+   "lane": "field",
+   "attached_to": "R2-1",
+   "legible": true,
+   "bbox": [
+    156.8,
+    276.0,
+    167.8,
+    287.0
+   ]
+  },
+  {
+   "tag": "HS R22",
+   "letters": "HS",
+   "loop": "R22",
+   "lane": "field",
+   "attached_to": "R2-2",
+   "legible": true,
+   "bbox": [
+    175.8,
+    276.0,
+    186.7,
+    287.0
+   ]
+  },
+  {
+   "tag": "HS R23",
+   "letters": "HS",
+   "loop": "R23",
+   "lane": "field",
+   "attached_to": "R2-3",
+   "legible": true,
+   "bbox": [
+    195.7,
+    276.0,
+    206.8,
+    287.0
+   ]
+  },
+  {
+   "tag": "HS R24",
+   "letters": "HS",
+   "loop": "R24",
+   "lane": "field",
+   "attached_to": "R2-4",
+   "legible": true,
+   "bbox": [
+    216.7,
+    276.0,
+    227.6,
+    287.0
+   ]
+  },
+  {
+   "tag": "AE 22",
+   "letters": "AE",
+   "loop": "22",
+   "lane": "field",
+   "attached_to": "TK-4",
+   "legible": true,
+   "bbox": [
+    143.5,
+    316.8,
+    154.4,
+    327.7
+   ]
+  },
+  {
+   "tag": "AE 21",
+   "letters": "AE",
+   "loop": "21",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003",
+   "legible": true,
+   "bbox": [
+    274.1,
+    352.8,
+    285.1,
+    363.7
+   ]
+  },
+  {
+   "tag": "FE 2",
+   "letters": "FE",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "10\"-CTW-003",
+   "legible": true,
+   "bbox": [
+    297.4,
+    367.2,
+    308.4,
+    378.1
+   ]
+  },
+  {
+   "tag": "FIT 2",
+   "letters": "FIT",
+   "loop": "2",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    312.4,
+    379.4,
+    323.3,
+    390.4
+   ]
+  },
+  {
+   "tag": "HS 8",
+   "letters": "HS",
+   "loop": "8",
+   "lane": "field",
+   "attached_to": "PU-8",
+   "legible": true,
+   "bbox": [
+    277.2,
+    280.4,
+    288.1,
+    291.4
+   ]
+  },
+  {
+   "tag": "SC 8",
+   "letters": "SC",
+   "loop": "8",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    288.2,
+    280.4,
+    299.2,
+    291.4
+   ]
+  },
+  {
+   "tag": "FS 8",
+   "letters": "FS",
+   "loop": "8",
+   "lane": "field",
+   "attached_to": "PU-8",
+   "legible": true,
+   "bbox": [
+    292.8,
+    295.2,
+    303.8,
+    306.2
+   ]
+  },
+  {
+   "tag": "HS A2",
+   "letters": "HS",
+   "loop": "A2",
+   "lane": "field",
+   "attached_to": "AG-2",
+   "legible": true,
+   "bbox": [
+    373.0,
+    321.1,
+    383.9,
+    332.0
+   ]
+  },
+  {
+   "tag": "LT 2",
+   "letters": "LT",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "TK-2",
+   "legible": true,
+   "bbox": [
+    351.6,
+    349.1,
+    362.5,
+    360.0
+   ]
+  },
+  {
+   "tag": "HS 9",
+   "letters": "HS",
+   "loop": "9",
+   "lane": "field",
+   "attached_to": "PU-9",
+   "legible": true,
+   "bbox": [
+    313.7,
+    286.2,
+    324.7,
+    297.1
+   ]
+  },
+  {
+   "tag": "SC 5",
+   "letters": "SC",
+   "loop": "5",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    530.5,
+    148.0,
+    541.4,
+    158.9
+   ]
+  },
+  {
+   "tag": "FS 5",
+   "letters": "FS",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PU-5",
+   "legible": true,
+   "bbox": [
+    512.5,
+    163.4,
+    523.4,
+    174.4
+   ]
+  },
+  {
+   "tag": "HS 5",
+   "letters": "HS",
+   "loop": "5",
+   "lane": "field",
+   "attached_to": "PU-5",
+   "legible": true,
+   "bbox": [
+    549.7,
+    180.5,
+    560.8,
+    191.4
+   ]
+  },
+  {
+   "tag": "HS 12",
+   "letters": "HS",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "PU-12",
+   "legible": true,
+   "bbox": [
+    560.8,
+    180.5,
+    571.7,
+    191.4
+   ]
+  },
+  {
+   "tag": "SK 1",
+   "letters": "SK",
+   "loop": "1",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    571.8,
+    180.5,
+    582.7,
+    191.4
+   ]
+  },
+  {
+   "tag": "FS 12",
+   "letters": "FS",
+   "loop": "12",
+   "lane": "field",
+   "attached_to": "PU-12",
+   "legible": true,
+   "bbox": [
+    517.2,
+    192.7,
+    528.1,
+    203.6
+   ]
+  },
+  {
+   "tag": "SC 12",
+   "letters": "SC",
+   "loop": "12",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    530.5,
+    200.2,
+    541.4,
+    211.1
+   ]
+  },
+  {
+   "tag": "SC 7",
+   "letters": "SC",
+   "loop": "7",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    540.8,
+    292.8,
+    551.8,
+    303.7
+   ]
+  },
+  {
+   "tag": "FS 7",
+   "letters": "FS",
+   "loop": "7",
+   "lane": "field",
+   "attached_to": "PU-7",
+   "legible": true,
+   "bbox": [
+    522.8,
+    308.3,
+    533.8,
+    319.2
+   ]
+  },
+  {
+   "tag": "HS 7",
+   "letters": "HS",
+   "loop": "7",
+   "lane": "field",
+   "attached_to": "PU-7",
+   "legible": true,
+   "bbox": [
+    560.0,
+    325.3,
+    571.1,
+    336.4
+   ]
+  },
+  {
+   "tag": "HS 13",
+   "letters": "HS",
+   "loop": "13",
+   "lane": "field",
+   "attached_to": "PU-13",
+   "legible": true,
+   "bbox": [
+    571.1,
+    325.3,
+    582.1,
+    336.4
+   ]
+  },
+  {
+   "tag": "SK 2",
+   "letters": "SK",
+   "loop": "2",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    582.1,
+    325.3,
+    593.0,
+    336.4
+   ]
+  },
+  {
+   "tag": "FS 13",
+   "letters": "FS",
+   "loop": "13",
+   "lane": "field",
+   "attached_to": "PU-13",
+   "legible": true,
+   "bbox": [
+    525.6,
+    338.8,
+    536.5,
+    349.7
+   ]
+  },
+  {
+   "tag": "SC 13",
+   "letters": "SC",
+   "loop": "13",
+   "lane": "control room",
+   "attached_to": null,
+   "legible": true,
+   "bbox": [
+    540.8,
+    346.4,
+    551.8,
+    357.5
+   ]
+  },
+  {
+   "tag": "HS S1",
+   "letters": "HS",
+   "loop": "S1",
+   "lane": "field",
+   "attached_to": "S-1",
+   "legible": true,
+   "bbox": [
+    569.4,
+    265.7,
+    580.3,
+    276.7
+   ]
+  },
+  {
+   "tag": "HS S2",
+   "letters": "HS",
+   "loop": "S2",
+   "lane": "field",
+   "attached_to": "S-2",
+   "legible": true,
+   "bbox": [
+    571.6,
+    417.2,
+    582.5,
+    428.2
+   ]
+  },
+  {
+   "tag": "HS G1",
+   "letters": "HS",
+   "loop": "G1",
+   "lane": "field",
+   "attached_to": "GR-1",
+   "legible": true,
+   "bbox": [
+    501.0,
+    275.3,
+    511.9,
+    286.2
+   ]
+  },
+  {
+   "tag": "HS G2",
+   "letters": "HS",
+   "loop": "G2",
+   "lane": "field",
+   "attached_to": "GR-2",
+   "legible": true,
+   "bbox": [
+    507.4,
+    413.8,
+    518.3,
+    424.8
+   ]
+  }
+ ],
+ "valves": [],
+ "offpage": [
+  {
+   "text": "TREATED WATER",
+   "direction": "out",
+   "bbox": [
+    33.0,
+    100.0,
+    78.5,
+    116.5
+   ]
+  },
+  {
+   "text": "TREATED WATER",
+   "direction": "out",
+   "bbox": [
+    33.0,
+    122.0,
+    78.5,
+    138.5
+   ]
+  },
+  {
+   "text": "RAW WATER",
+   "direction": "in",
+   "bbox": [
+    624.5,
+    185.0,
+    670.0,
+    201.5
+   ]
+  },
+  {
+   "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "direction": "in",
+   "bbox": [
+    359.5,
+    435.5,
+    411.0,
+    461.0
+   ]
+  },
+  {
+   "text": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "direction": "in",
+   "bbox": [
+    359.5,
+    476.0,
+    411.0,
+    501.0
+   ]
+  }
+ ],
+ "flow_edges": [
+  {
+   "from": "TK-3",
+   "to": "TREATED WATER",
+   "direction": "known"
+  },
+  {
+   "from": "TK-4",
+   "to": "TREATED WATER",
+   "direction": "known"
+  },
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "to": "FE 1",
+   "direction": "known"
+  },
+  {
+   "from": "FE 1",
+   "to": "AE 11",
+   "direction": "known"
+  },
+  {
+   "from": "AE 11",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "to": "FE 2",
+   "direction": "known"
+  },
+  {
+   "from": "FE 2",
+   "to": "AE 21",
+   "direction": "known"
+  },
+  {
+   "from": "AE 21",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "TK-1",
+   "to": "PU-6",
+   "direction": "known"
+  },
+  {
+   "from": "PU-6",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "TK-1",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "PU-5",
+   "to": "TK-3",
+   "direction": "known"
+  },
+  {
+   "from": "PU-5",
+   "to": "TK-1",
+   "direction": "known"
+  },
+  {
+   "from": "TK-2",
+   "to": "PU-8",
+   "direction": "known"
+  },
+  {
+   "from": "PU-8",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "TK-2",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "PU-7",
+   "to": "TK-4",
+   "direction": "known"
+  },
+  {
+   "from": "PU-7",
+   "to": "TK-2",
+   "direction": "known"
+  },
+  {
+   "from": "S-1",
+   "to": "PU-12",
+   "direction": "known"
+  },
+  {
+   "from": "PU-12",
+   "to": "GR-1",
+   "direction": "known"
+  },
+  {
+   "from": "GR-1",
+   "to": "PU-5",
+   "direction": "known"
+  },
+  {
+   "from": "S-2",
+   "to": "PU-13",
+   "direction": "known"
+  },
+  {
+   "from": "PU-13",
+   "to": "GR-2",
+   "direction": "known"
+  },
+  {
+   "from": "GR-2",
+   "to": "PU-7",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "S-1",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "GR-1",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "S-2",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER",
+   "to": "GR-2",
+   "direction": "known"
+  },
+  {
+   "from": "TK-2",
+   "to": "PU-9",
+   "direction": "unknown"
+  },
+  {
+   "from": "PU-9",
+   "to": "TK-1",
+   "direction": "unknown"
+  },
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "to": "TK-3",
+   "direction": "known",
+   "optional": true
+  },
+  {
+   "from": "CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS",
+   "to": "TK-4",
+   "direction": "known",
+   "optional": true
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "HS R11",
+   "to": "R1-1"
+  },
+  {
+   "from": "HS R12",
+   "to": "R1-2"
+  },
+  {
+   "from": "HS R13",
+   "to": "R1-3"
+  },
+  {
+   "from": "HS R14",
+   "to": "R1-4"
+  },
+  {
+   "from": "HS R21",
+   "to": "R2-1"
+  },
+  {
+   "from": "HS R22",
+   "to": "R2-2"
+  },
+  {
+   "from": "HS R23",
+   "to": "R2-3"
+  },
+  {
+   "from": "HS R24",
+   "to": "R2-4"
+  },
+  {
+   "from": "HS A1",
+   "to": "AG-1"
+  },
+  {
+   "from": "HS A2",
+   "to": "AG-2"
+  },
+  {
+   "from": "HS S1",
+   "to": "S-1"
+  },
+  {
+   "from": "HS S2",
+   "to": "S-2"
+  },
+  {
+   "from": "HS G1",
+   "to": "GR-1"
+  },
+  {
+   "from": "HS G2",
+   "to": "GR-2"
+  },
+  {
+   "from": "HS 9",
+   "to": "PU-9"
+  },
+  {
+   "from": "AE 12",
+   "to": "AIT 1"
+  },
+  {
+   "from": "AE 22",
+   "to": "AIT 1"
+  },
+  {
+   "from": "AE 11",
+   "to": "AIT 1"
+  },
+  {
+   "from": "AE 21",
+   "to": "AIT 1"
+  },
+  {
+   "from": "FE 1",
+   "to": "FIT 1"
+  },
+  {
+   "from": "FE 2",
+   "to": "FIT 2"
+  },
+  {
+   "from": "HS 6",
+   "to": "PU-6"
+  },
+  {
+   "from": "FS 6",
+   "to": "PU-6"
+  },
+  {
+   "from": "HS 8",
+   "to": "PU-8"
+  },
+  {
+   "from": "FS 8",
+   "to": "PU-8"
+  },
+  {
+   "from": "FS 5",
+   "to": "SC 5"
+  },
+  {
+   "from": "HS 5",
+   "to": "SC 5"
+  },
+  {
+   "from": "SC 5",
+   "to": "PU-5"
+  },
+  {
+   "from": "SK 1",
+   "to": "SC 5"
+  },
+  {
+   "from": "FS 12",
+   "to": "SC 12"
+  },
+  {
+   "from": "HS 12",
+   "to": "SC 12"
+  },
+  {
+   "from": "SC 12",
+   "to": "PU-12"
+  },
+  {
+   "from": "SK 1",
+   "to": "SC 12"
+  },
+  {
+   "from": "FS 7",
+   "to": "SC 7"
+  },
+  {
+   "from": "HS 7",
+   "to": "SC 7"
+  },
+  {
+   "from": "SC 7",
+   "to": "PU-7"
+  },
+  {
+   "from": "SK 2",
+   "to": "SC 7"
+  },
+  {
+   "from": "FS 13",
+   "to": "SC 13"
+  },
+  {
+   "from": "HS 13",
+   "to": "SC 13"
+  },
+  {
+   "from": "SC 13",
+   "to": "PU-13"
+  },
+  {
+   "from": "SK 2",
+   "to": "SC 13"
+  },
+  {
+   "from": "TK-1",
+   "to": "LT 1",
+   "optional": true
+  },
+  {
+   "from": "TK-2",
+   "to": "LT 2",
+   "optional": true
+  }
+ ],
+ "loops": [
+  {
+   "measure": "FS 5",
+   "logic": [
+    "SC 5"
+   ],
+   "final": "PU-5"
+  },
+  {
+   "measure": "FS 12",
+   "logic": [
+    "SC 12"
+   ],
+   "final": "PU-12"
+  },
+  {
+   "measure": "FS 7",
+   "logic": [
+    "SC 7"
+   ],
+   "final": "PU-7"
+  },
+  {
+   "measure": "FS 13",
+   "logic": [
+    "SC 13"
+   ],
+   "final": "PU-13"
+  },
+  {
+   "measure": "FS 6",
+   "logic": [],
+   "final": "PU-6"
+  },
+  {
+   "measure": "FS 8",
+   "logic": [],
+   "final": "PU-8"
+  }
+ ],
+ "io_points": [],
+ "notes": "Read from renders (no text layer) at zoom 8-20; bbox overlay checked. BUBBLE COUNT: vector extraction finds 57 circles of 11 pt; 11 are legend symbols, 46 are process bubbles, all keyed (35 field, 11 control room). LANES: circle with bar = control room (SC 5/6/7/8/12/13, SK 1/2, FIT 1/2, AIT 1); all others plain = field. No circle-in-square / XC control panel is drawn on the process (XC appears only in the legend), so io_points is empty. VALVES: none tagged and none actuated; only manual butterfly, check, gate, ball, flush-port and strainer symbols. The legend's electrically actuated ball valve and pressure regulator are not used on the sheet. DUPLICATE LABELS: AE-11/AE-12/AE-21/AE-22 written at the pH probes are the same instruments as bubbles AE 11/12/21/22. 'FIT-1' and 'FIT-2' written beside the PU-6/PU-8 area, next to the mag-meter tubes (M), normalise to the control-room bubbles FIT 1/FIT 2 and are not keyed twice. In flow edges the inline mag-meter tubes are represented by their wired bubbles FE 1/FE 2, and the inline pH probes by AE 11/AE 21. INTERCONNECT DIAMONDS (I, untagged) are treated as signal junctions. One edge is keyed from each switch to the element the junction feeds: SC for PU-5/12/7/13, and the pump motor directly for PU-6/PU-8 (there the diamond's third line goes to the motor). No FS-HS pair edges. SC 6 and SC 8 are drawn tangent to HS 6 and HS 8 with no signal line of their own, so they have no signal edges. SK 1 links SC 5 and SC 12; SK 2 links SC 7 and SC 13 (dashed, as drawn). AIT 1 bus: AE 12 and AE 22 join from the left, AE 11 and AE 21 from the right (AE 21 line crosses LS-012 with break marks); one edge per AE. LT 1/LT 2: the guided-wave-radar line (legend symbol) into TK-1/TK-2 is the sensing element, not an electrical signal, so it is not a signal edge; attached_to = tank. ATTACHED_TO: each FS taps its pump's discharge riser upstream of the check valve, where no line number is written, so = pump. AE 11/FE 1 and AE 21/FE 2 = 10\"-CTW-003 (that label is drawn at both reactor feed runs). PU-9: HS 9 is F/R (forward/reverse), so the PU-9 transfers TK-1 <-> TK-2 are direction unknown. Nominal order: TK-2 (LS-008 to the suction end) -> PU-9 -> TK-1 (LS-007 from the top discharge). FLOW: LS-011 PU-6->TK-3; LS-015 PU-5->TK-3; LS-017 TK-1 top nozzle->TK-3 (arrow); LS-005 PU-5->TK-1; LS-009 TK-1->PU-6. Mirror on the lower train: LS-012 PU-8->TK-4, LS-016 PU-7->TK-4, LS-018 TK-2->TK-4, LS-006 PU-7->TK-2, LS-010 TK-2->PU-8. Slaker trains: S-1 -LS-013-> PU-12 -LS-001-> GR-1 -LS-003-> PU-5; S-2 -LS-014-> PU-13 -LS-002-> GR-2 -LS-004-> PU-7 (arrows drawn). RAW WATER -> S-1 (RW-006), GR-1 (1\"-RW-008), S-2 (RW-007), GR-2 (1\"-RW-009). OFFPAGE: two identical 'TREATED WATER' connectors (out; top fed by TK-3 via 10\"/14\"-TW-001, lower fed by TK-4 via 10\"/14\"-TW-002). Two identical 'CONTAMINATED WATER FROM OPEN PIT SUBMERSIBLE PUMPS' connectors (in; upper -> 14\"-CTW-004 -> FE 1 -> AE 11 -> TK-3, lower -> 14\"-CTW-003 -> FE 2 -> AE 21 -> TK-4). NOT KEYED: LIME truck and the 4\"-L-001/L-002 lines to S-1/S-2 (vehicle, no edge); 'TO WASTE BIN' arrows, drains, C.O., vents and sample-collection points (not connectors or equipment). EQUIPMENT KIND: portable slakers = package; grit removers = other; R1-x, R2-x and AG-x = mixer. Generic names (REACTOR TANK, PROGRESSIVE CAVITY PUMP, etc.) go in alt_tags per the convention, although they are not unique. LOOPS: these are flow-switch trip interlocks, not modulating loops. Four have SC logic; FS 6 and FS 8 act through an interconnect straight on the motor (logic []). AIT 1 and FIT 1/2 have no drawn final element, so they form no loop.",
+ "adjudication": "Agreement: equipment 25/25, instruments 46/46, off-page 5/5, loops 6/6 identical, io empty in both. Flow: AE-11/AE-21 (pH probe) and FE 1/FE 2 (mag meter) are drawn as inline bodies in 10\"-CTW-003/-004 (checked on a zoom-7 crop), so CONTAMINATED WATER -> FE -> AE -> TK-3/TK-4 (reader B) is the key; reader A's direct CONTAMINATED WATER -> TK-3/TK-4 is optional. Signals: LT 1/LT 2 -> TK-1/TK-2 radar probe lines (reader A only) optional, as on R1. Equipment kind of S-1/S-2 differs (other vs package), not scored."
+}

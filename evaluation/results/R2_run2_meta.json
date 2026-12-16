@@ -1,0 +1,16 @@
+{
+ "tool": "pnid skill v2.0",
+ "sheet": "R2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "returncode": 0,
+ "wall_s": 224.1,
+ "is_error": false,
+ "duration_ms": 222594,
+ "num_turns": 32,
+ "total_cost_usd": 1.4260693999999998,
+ "input_tokens": 48,
+ "output_tokens": 19771,
+ "cache_read_input_tokens": 1643007,
+ "cache_creation_input_tokens": 87732
+}

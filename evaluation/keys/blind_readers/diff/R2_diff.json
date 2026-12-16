@@ -1,0 +1,44 @@
+{
+ "sheet": "R2",
+ "lists": {
+  "equipment": {
+   "agree": 7,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "instruments": {
+   "agree": 42,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "valves": {
+   "agree": 0,
+   "only_a": [],
+   "only_b": [],
+   "attr_diff": []
+  },
+  "flow_edges": {
+   "agree": 8,
+   "only_a": [],
+   "only_b": []
+  },
+  "signal_edges": {
+   "agree": 26,
+   "only_a": [],
+   "only_b": []
+  },
+  "offpage": {
+   "agree": 3,
+   "only_a": [],
+   "only_b": []
+  },
+  "io_points": {
+   "agree": 20,
+   "only_a": [],
+   "only_b": [],
+   "signal_diff": []
+  }
+ }
+}

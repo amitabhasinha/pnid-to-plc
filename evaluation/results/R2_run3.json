@@ -1,0 +1,779 @@
+{
+ "equipment": [
+  {
+   "tag": "RAW WATER POND",
+   "kind": "basin",
+   "label": ""
+  },
+  {
+   "tag": "RUTTAN LAKE",
+   "kind": "basin",
+   "label": "EL 284.49 MASL MAX / 245.0 MIN"
+  },
+  {
+   "tag": "BREHAUT LAKE",
+   "kind": "basin",
+   "label": "(FUTURE)"
+  },
+  {
+   "tag": "RUTTAN OPEN PIT",
+   "kind": "basin",
+   "label": "EL 280.0 MASL MAX / 245.0 MIN"
+  },
+  {
+   "tag": "PU-3",
+   "kind": "pump",
+   "label": "100 GPM 20 PSI"
+  },
+  {
+   "tag": "PU-4",
+   "kind": "pump",
+   "label": "100 GPM 20 PSI"
+  },
+  {
+   "tag": "PU-1",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "PU-2",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "PU-14",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "PU-15",
+   "kind": "pump",
+   "label": null
+  },
+  {
+   "tag": "MILL POND",
+   "kind": "basin",
+   "label": "EL 285.76m"
+  },
+  {
+   "tag": "MOBILE PUMP STATION",
+   "kind": "package",
+   "label": "VENDOR SKID"
+  }
+ ],
+ "instruments": [
+  {
+   "tag": "SC 1",
+   "letters": "SC",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "YSX 1A",
+   "letters": "YSX",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "YSX 1B",
+   "letters": "YSX",
+   "loop": "1B",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "HS 1A",
+   "letters": "HS",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "HS 1B",
+   "letters": "HS",
+   "loop": "1B",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "SK 1",
+   "letters": "SK",
+   "loop": "1",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "YI 1B",
+   "letters": "YI",
+   "loop": "1B",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "YAX 1A",
+   "letters": "YAX",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": "PU-1",
+   "legible": true
+  },
+  {
+   "tag": "SC 2",
+   "letters": "SC",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "YSX 2A",
+   "letters": "YSX",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "YSX 2B",
+   "letters": "YSX",
+   "loop": "2B",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "HS 2A",
+   "letters": "HS",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "HS 2B",
+   "letters": "HS",
+   "loop": "2B",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "SK 2",
+   "letters": "SK",
+   "loop": "2",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "YI 2B",
+   "letters": "YI",
+   "loop": "2B",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "YAX 2A",
+   "letters": "YAX",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": "PU-2",
+   "legible": true
+  },
+  {
+   "tag": "SC 14",
+   "letters": "SC",
+   "loop": "14",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "YSX 14A",
+   "letters": "YSX",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "YSX 14B",
+   "letters": "YSX",
+   "loop": "14B",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "HS 14A",
+   "letters": "HS",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "HS 14B",
+   "letters": "HS",
+   "loop": "14B",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "SK 14",
+   "letters": "SK",
+   "loop": "14",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "YI 14B",
+   "letters": "YI",
+   "loop": "14B",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "YAX 14A",
+   "letters": "YAX",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": "PU-14",
+   "legible": true
+  },
+  {
+   "tag": "SC 15",
+   "letters": "SC",
+   "loop": "15",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "YSX 15A",
+   "letters": "YSX",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "YSX 15B",
+   "letters": "YSX",
+   "loop": "15B",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "HS 15A",
+   "letters": "HS",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "HS 15B",
+   "letters": "HS",
+   "loop": "15B",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "SK 15",
+   "letters": "SK",
+   "loop": "15",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "YI 15B",
+   "letters": "YI",
+   "loop": "15B",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "YAX 15A",
+   "letters": "YAX",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": "PU-15",
+   "legible": true
+  },
+  {
+   "tag": "HS P3",
+   "letters": "HS",
+   "loop": "P3",
+   "lane": "field",
+   "attached_to": "PU-3",
+   "legible": true
+  },
+  {
+   "tag": "HS P4",
+   "letters": "HS",
+   "loop": "P4",
+   "lane": "field",
+   "attached_to": "PU-4",
+   "legible": true
+  },
+  {
+   "tag": "XC 1A",
+   "letters": "XC",
+   "loop": "1A",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 1B",
+   "letters": "XC",
+   "loop": "1B",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 2A",
+   "letters": "XC",
+   "loop": "2A",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 2B",
+   "letters": "XC",
+   "loop": "2B",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 14A",
+   "letters": "XC",
+   "loop": "14A",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 14B",
+   "letters": "XC",
+   "loop": "14B",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 15A",
+   "letters": "XC",
+   "loop": "15A",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  },
+  {
+   "tag": "XC 15B",
+   "letters": "XC",
+   "loop": "15B",
+   "lane": "field",
+   "attached_to": null,
+   "legible": true
+  }
+ ],
+ "valves": [],
+ "offpage": [
+  {
+   "text": "RAW WATER M701",
+   "direction": "out"
+  },
+  {
+   "text": "TREATED WATER M701",
+   "direction": "in"
+  },
+  {
+   "text": "CONTAMINATED WATER M701",
+   "direction": "out"
+  }
+ ],
+ "flow_edges": [
+  {
+   "from": "RAW WATER POND",
+   "to": "PU-3",
+   "direction": "known"
+  },
+  {
+   "from": "RAW WATER POND",
+   "to": "PU-4",
+   "direction": "known"
+  },
+  {
+   "from": "PU-3",
+   "to": "RAW WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "PU-4",
+   "to": "RAW WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "MOBILE PUMP STATION",
+   "to": "RAW WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "TREATED WATER M701",
+   "to": "MILL POND",
+   "direction": "known"
+  },
+  {
+   "from": "MILL POND",
+   "to": "RUTTAN LAKE",
+   "direction": "known"
+  },
+  {
+   "from": "PU-1",
+   "to": "CONTAMINATED WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "PU-2",
+   "to": "CONTAMINATED WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "PU-14",
+   "to": "CONTAMINATED WATER M701",
+   "direction": "known"
+  },
+  {
+   "from": "PU-15",
+   "to": "CONTAMINATED WATER M701",
+   "direction": "known"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "HS 14B",
+   "to": "XC 14A"
+  },
+  {
+   "from": "HS 1B",
+   "to": "XC 1B"
+  },
+  {
+   "from": "HS 2B",
+   "to": "XC 2A"
+  },
+  {
+   "from": "XC 14A",
+   "to": "XC 14B"
+  },
+  {
+   "from": "XC 1A",
+   "to": "XC 1B"
+  },
+  {
+   "from": "HS 14B",
+   "to": "XC 14B"
+  },
+  {
+   "from": "HS 1B",
+   "to": "XC 1A"
+  },
+  {
+   "from": "HS 15B",
+   "to": "XC 15B"
+  },
+  {
+   "from": "XC 15A",
+   "to": "XC 15B"
+  },
+  {
+   "from": "HS 2B",
+   "to": "XC 2B"
+  },
+  {
+   "from": "HS 15B",
+   "to": "XC 15A"
+  },
+  {
+   "from": "XC 2A",
+   "to": "XC 2B"
+  },
+  {
+   "from": "HS P3",
+   "to": "PU-3"
+  },
+  {
+   "from": "HS P4",
+   "to": "PU-4"
+  },
+  {
+   "from": "SC 1",
+   "to": "PU-1"
+  },
+  {
+   "from": "XC 1A",
+   "to": "SC 1"
+  },
+  {
+   "from": "HS 1A",
+   "to": "SC 1"
+  },
+  {
+   "from": "SC 2",
+   "to": "PU-2"
+  },
+  {
+   "from": "XC 2A",
+   "to": "SC 2"
+  },
+  {
+   "from": "HS 2A",
+   "to": "SC 2"
+  },
+  {
+   "from": "SC 14",
+   "to": "PU-14"
+  },
+  {
+   "from": "XC 14A",
+   "to": "SC 14"
+  },
+  {
+   "from": "HS 14A",
+   "to": "SC 14"
+  },
+  {
+   "from": "SC 15",
+   "to": "PU-15"
+  },
+  {
+   "from": "XC 15A",
+   "to": "SC 15"
+  },
+  {
+   "from": "HS 15A",
+   "to": "SC 15"
+  }
+ ],
+ "loops": [],
+ "io_points": [
+  {
+   "tag": "HS-1A",
+   "field_tag": "PU-1",
+   "signal": "DI",
+   "panel": "XC-1A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-1A",
+   "field_tag": "SC-1",
+   "signal": "DI",
+   "panel": "XC-1A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-1B",
+   "field_tag": "SC-1",
+   "signal": "DI",
+   "panel": "XC-1A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-1B",
+   "field_tag": "PU-1",
+   "signal": "DI",
+   "panel": "XC-1B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YI-1B",
+   "field_tag": "PU-1",
+   "signal": "DO",
+   "panel": "XC-1B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YAX-1A",
+   "field_tag": "PU-1",
+   "signal": "DO",
+   "panel": "XC-1B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "SK-1",
+   "field_tag": "SC-1",
+   "signal": "AI",
+   "panel": "XC-1B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-2A",
+   "field_tag": "PU-2",
+   "signal": "DI",
+   "panel": "XC-2A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-2A",
+   "field_tag": "SC-2",
+   "signal": "DI",
+   "panel": "XC-2A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-2B",
+   "field_tag": "SC-2",
+   "signal": "DI",
+   "panel": "XC-2A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-2B",
+   "field_tag": "PU-2",
+   "signal": "DI",
+   "panel": "XC-2B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YI-2B",
+   "field_tag": "PU-2",
+   "signal": "DO",
+   "panel": "XC-2B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YAX-2A",
+   "field_tag": "PU-2",
+   "signal": "DO",
+   "panel": "XC-2B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "SK-2",
+   "field_tag": "SC-2",
+   "signal": "AI",
+   "panel": "XC-2B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-14A",
+   "field_tag": "PU-14",
+   "signal": "DI",
+   "panel": "XC-14A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-14A",
+   "field_tag": "SC-14",
+   "signal": "DI",
+   "panel": "XC-14A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-14B",
+   "field_tag": "SC-14",
+   "signal": "DI",
+   "panel": "XC-14A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-14B",
+   "field_tag": "PU-14",
+   "signal": "DI",
+   "panel": "XC-14B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YI-14B",
+   "field_tag": "PU-14",
+   "signal": "DO",
+   "panel": "XC-14B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YAX-14A",
+   "field_tag": "PU-14",
+   "signal": "DO",
+   "panel": "XC-14B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "SK-14",
+   "field_tag": "SC-14",
+   "signal": "AI",
+   "panel": "XC-14B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-15A",
+   "field_tag": "PU-15",
+   "signal": "DI",
+   "panel": "XC-15A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-15A",
+   "field_tag": "SC-15",
+   "signal": "DI",
+   "panel": "XC-15A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YSX-15B",
+   "field_tag": "SC-15",
+   "signal": "DI",
+   "panel": "XC-15A",
+   "basis": "drawn"
+  },
+  {
+   "tag": "HS-15B",
+   "field_tag": "PU-15",
+   "signal": "DI",
+   "panel": "XC-15B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YI-15B",
+   "field_tag": "PU-15",
+   "signal": "DO",
+   "panel": "XC-15B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "YAX-15A",
+   "field_tag": "PU-15",
+   "signal": "DO",
+   "panel": "XC-15B",
+   "basis": "drawn"
+  },
+  {
+   "tag": "SK-15",
+   "field_tag": "SC-15",
+   "signal": "AI",
+   "panel": "XC-15B",
+   "basis": "drawn"
+  }
+ ]
+}
